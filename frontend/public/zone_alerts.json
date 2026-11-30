@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-11-30T15:55:12.604927-05:00",
-  "session_open": true,
+  "checked_at": "2026-11-30T16:03:52.657308-05:00",
+  "session_open": false,
   "quotes": {
     "RY.TO": {
       "price": 268.65,
@@ -449,33 +449,11 @@
     "BCE": "2026-11-30",
     "XIC": "2026-11-30"
   },
-  "fresh": [],
-  "already_alerted": [
-    "AEM",
-    "BCE",
-    "CNQ",
-    "CVE",
-    "IFC",
-    "L",
-    "QQC",
-    "TRI",
-    "VFV",
-    "VUN",
-    "XAW",
-    "XBAL",
-    "XEG",
-    "XEI",
-    "XEQT",
-    "XGRO",
-    "XIC",
-    "ZAG",
-    "ZQQ",
-    "ZSP"
-  ],
+  "note": "Session closed. Nothing was fetched; last quotes and alerts kept.",
   "email": {
-    "at": "2026-11-30T15:55:12.604927-05:00",
+    "at": "2026-11-30T16:03:52.657308-05:00",
     "tickers": [],
-    "status": "nothing new in zone",
+    "status": "session closed",
     "channel": null,
     "error": null
   }
