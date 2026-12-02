@@ -1,47 +1,36 @@
 {
-    "SLS": {
+    "AM": {
         "data": {
-            "sector": "Healthcare",
-            "industry": "Biotechnology",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0.0,
-            "description": "SELLAS Life Sciences Group, Inc., a late-stage clinical biopharmaceutical company, focuses on the development of novel therapeutics for various cancer indications in the United States. The company's l..."
+            "sector": "Energy",
+            "industry": "Oil & Gas Midstream",
+            "pe": 15.14,
+            "peg": 0.94,
+            "debt_to_equity": 1.45,
+            "description": "Antero Midstream Corporation owns, operates, and develops midstream energy assets in the Appalachian Basin. It operates in two segments, Gathering and Processing, and Water Handling. The gathering and..."
         },
-        "updated_at": "2026-12-02T12:32:16.407370"
+        "updated_at": "2026-12-02T16:55:44.625112"
     },
-    "NVDA": {
+    "ALAB": {
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 16.39,
-            "peg": 0.17,
-            "debt_to_equity": 0.14,
-            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
+            "pe": 78.12,
+            "peg": 0.81,
+            "debt_to_equity": 0.02,
+            "description": "Astera Labs, Inc. designs, manufactures, and sells semiconductor-based connectivity solutions for cloud and AI infrastructure in Taiwan and the United States. It offers an intelligent connectivity pla..."
         },
-        "updated_at": "2026-12-02T12:32:20.554255"
+        "updated_at": "2026-12-02T16:55:49.504834"
     },
-    "OKTA": {
+    "CRDO": {
         "data": {
             "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 124.27,
-            "peg": 1.4,
+            "industry": "Semiconductors",
+            "pe": 39.94,
+            "peg": 0.13,
             "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+            "description": "Credo Technology Group Holding Ltd provides various high-speed connectivity solutions for optical and electrical Ethernet and PCIe applications in the United States, Taiwan, Mainland China, Hong Kong,..."
         },
-        "updated_at": "2026-12-02T12:32:24.563345"
-    },
-    "CRWD": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 1941.42,
-            "peg": 0,
-            "debt_to_equity": 0.14,
-            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
-        },
-        "updated_at": "2026-12-02T12:32:28.462843"
+        "updated_at": "2026-12-02T16:55:59.177034"
     },
     "GTLB": {
         "data": {
@@ -52,39 +41,50 @@
             "debt_to_equity": 0,
             "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
         },
-        "updated_at": "2026-12-02T12:32:32.313845"
+        "updated_at": "2026-12-02T16:56:03.704830"
     },
-    "AMD": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Semiconductors",
-            "pe": 99.08,
-            "peg": 12.08,
-            "debt_to_equity": 0.13,
-            "description": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligenc..."
-        },
-        "updated_at": "2026-12-02T12:32:36.186732"
-    },
-    "YOU": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Application",
-            "pe": 34.45,
-            "peg": 0.75,
-            "debt_to_equity": 0.83,
-            "description": "Clear Secure, Inc. operates a secure identity platform under the CLEAR brand name primarily in the United States. It provides secure identity platform, a multi-layered infrastructure consisting of fro..."
-        },
-        "updated_at": "2026-12-02T12:32:40.029718"
-    },
-    "TSLA": {
+    "MCD": {
         "data": {
             "sector": "Consumer Cyclical",
-            "industry": "Auto Manufacturers",
-            "pe": 466.44,
-            "peg": 40.78,
-            "debt_to_equity": 0.18,
-            "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in tw..."
+            "industry": "Restaurants",
+            "pe": 22.39,
+            "peg": 4.05,
+            "debt_to_equity": 0,
+            "description": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburg..."
         },
-        "updated_at": "2026-12-02T12:32:49.078894"
+        "updated_at": "2026-12-02T16:56:08.221582"
+    },
+    "SNDK": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Computer Hardware",
+            "pe": 5.37,
+            "peg": 0,
+            "debt_to_equity": 0.01,
+            "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The co..."
+        },
+        "updated_at": "2026-12-02T16:56:12.657875"
+    },
+    "QQQ": {
+        "data": {
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 27.43,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from ti..."
+        },
+        "updated_at": "2026-12-02T16:56:17.156397"
+    },
+    "CRWD": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 1923.5,
+            "peg": 0,
+            "debt_to_equity": 0.14,
+            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
+        },
+        "updated_at": "2026-12-02T16:56:20.557814"
     }
 }

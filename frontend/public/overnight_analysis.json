@@ -483,7 +483,7 @@
     ],
     "status": "error",
     "last_refresh": "2026-12-01T12:34:52.000758+00:00",
-    "last_attempt": "2026-12-02T12:32:54.239677+00:00",
+    "last_attempt": "2026-12-02T16:56:23.516870+00:00",
     "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://finnhub.io/api/v1/calendar/earnings?from=2026-12-01&to=2026-12-09",
     "sources": {
         "finnhub": "earnings calendar and headlines",
