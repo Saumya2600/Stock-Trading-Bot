@@ -1,36 +1,14 @@
 {
-    "ORCL": {
+    "SLS": {
         "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 17.31,
-            "peg": 2.75,
-            "debt_to_equity": 2.52,
-            "description": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various clo..."
-        },
-        "updated_at": "2026-12-02T11:46:44.331345"
-    },
-    "IT": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Information Technology Services",
-            "pe": 13.18,
-            "peg": 1.13,
-            "debt_to_equity": 0,
-            "description": "Gartner, Inc. provides business and technology insights to support decision-making and performance on an organization's mission-critical priorities in the United States, Canada, Europe, the Middle Eas..."
-        },
-        "updated_at": "2026-12-02T11:46:49.385510"
-    },
-    "GTLB": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
+            "sector": "Healthcare",
+            "industry": "Biotechnology",
             "pe": 0,
             "peg": 0,
-            "debt_to_equity": 0,
-            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
+            "debt_to_equity": 0.0,
+            "description": "SELLAS Life Sciences Group, Inc., a late-stage clinical biopharmaceutical company, focuses on the development of novel therapeutics for various cancer indications in the United States. The company's l..."
         },
-        "updated_at": "2026-12-02T11:46:53.679822"
+        "updated_at": "2026-12-02T12:32:16.407370"
     },
     "NVDA": {
         "data": {
@@ -41,29 +19,7 @@
             "debt_to_equity": 0.14,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-02T11:46:57.950475"
-    },
-    "RDDT": {
-        "data": {
-            "sector": "Communication Services",
-            "industry": "Internet Content & Information",
-            "pe": 20.16,
-            "peg": 0.16,
-            "debt_to_equity": 0.01,
-            "description": "Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goo..."
-        },
-        "updated_at": "2026-12-02T11:47:02.224874"
-    },
-    "BE": {
-        "data": {
-            "sector": "Industrials",
-            "industry": "Electrical Equipment & Parts",
-            "pe": 137.71,
-            "peg": 0.06,
-            "debt_to_equity": 1.42,
-            "description": "Bloom Energy Corporation designs, manufactures, sells, and installs solid oxide fuel cell systems for on-site power generation in the United States and internationally. It offers Bloom Energy Server, ..."
-        },
-        "updated_at": "2026-12-02T11:47:06.489427"
+        "updated_at": "2026-12-02T12:32:20.554255"
     },
     "OKTA": {
         "data": {
@@ -74,17 +30,61 @@
             "debt_to_equity": 0.01,
             "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
         },
-        "updated_at": "2026-12-02T11:47:10.764678"
+        "updated_at": "2026-12-02T12:32:24.563345"
     },
-    "CRWV": {
+    "CRWD": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 1941.42,
+            "peg": 0,
+            "debt_to_equity": 0.14,
+            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
+        },
+        "updated_at": "2026-12-02T12:32:28.462843"
+    },
+    "GTLB": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
             "pe": 0,
             "peg": 0,
-            "debt_to_equity": 16.45,
-            "description": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietar..."
+            "debt_to_equity": 0,
+            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
         },
-        "updated_at": "2026-12-02T11:47:20.264009"
+        "updated_at": "2026-12-02T12:32:32.313845"
+    },
+    "AMD": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Semiconductors",
+            "pe": 99.08,
+            "peg": 12.08,
+            "debt_to_equity": 0.13,
+            "description": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligenc..."
+        },
+        "updated_at": "2026-12-02T12:32:36.186732"
+    },
+    "YOU": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Application",
+            "pe": 34.45,
+            "peg": 0.75,
+            "debt_to_equity": 0.83,
+            "description": "Clear Secure, Inc. operates a secure identity platform under the CLEAR brand name primarily in the United States. It provides secure identity platform, a multi-layered infrastructure consisting of fro..."
+        },
+        "updated_at": "2026-12-02T12:32:40.029718"
+    },
+    "TSLA": {
+        "data": {
+            "sector": "Consumer Cyclical",
+            "industry": "Auto Manufacturers",
+            "pe": 466.44,
+            "peg": 40.78,
+            "debt_to_equity": 0.18,
+            "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in tw..."
+        },
+        "updated_at": "2026-12-02T12:32:49.078894"
     }
 }
