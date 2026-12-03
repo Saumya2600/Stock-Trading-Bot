@@ -1,90 +1,90 @@
 {
-    "AM": {
-        "data": {
-            "sector": "Energy",
-            "industry": "Oil & Gas Midstream",
-            "pe": 15.14,
-            "peg": 0.94,
-            "debt_to_equity": 1.45,
-            "description": "Antero Midstream Corporation owns, operates, and develops midstream energy assets in the Appalachian Basin. It operates in two segments, Gathering and Processing, and Water Handling. The gathering and..."
-        },
-        "updated_at": "2026-12-02T16:55:44.625112"
-    },
-    "ALAB": {
+    "NVDA": {
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 78.12,
-            "peg": 0.81,
-            "debt_to_equity": 0.02,
-            "description": "Astera Labs, Inc. designs, manufactures, and sells semiconductor-based connectivity solutions for cloud and AI infrastructure in Taiwan and the United States. It offers an intelligent connectivity pla..."
+            "pe": 16.3,
+            "peg": 0.17,
+            "debt_to_equity": 0.14,
+            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-02T16:55:49.504834"
+        "updated_at": "2026-12-03T12:32:02.255787"
     },
-    "CRDO": {
+    "CRM": {
         "data": {
             "sector": "Technology",
-            "industry": "Semiconductors",
-            "pe": 39.94,
-            "peg": 0.13,
-            "debt_to_equity": 0.01,
-            "description": "Credo Technology Group Holding Ltd provides various high-speed connectivity solutions for optical and electrical Ethernet and PCIe applications in the United States, Taiwan, Mainland China, Hong Kong,..."
+            "industry": "Software - Application",
+            "pe": 17.6,
+            "peg": 0.51,
+            "debt_to_equity": 1.1,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-02T16:55:59.177034"
+        "updated_at": "2026-12-03T12:32:07.205183"
     },
-    "GTLB": {
+    "BYND": {
+        "data": {
+            "sector": "Consumer Defensive",
+            "industry": "Packaged Foods",
+            "pe": 0.42,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "Beyond Meat, Inc., a plant-based meat company, engages in the development, manufacture, marketing, and sale of plant-based meat products under the Beyond brand name in the United States and internatio..."
+        },
+        "updated_at": "2026-12-03T12:32:11.475586"
+    },
+    "MSFT": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 24.87,
+            "peg": 1.54,
+            "debt_to_equity": 0.28,
+            "description": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applicat..."
+        },
+        "updated_at": "2026-12-03T12:32:15.740480"
+    },
+    "AI": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
             "pe": 0,
             "peg": 0,
-            "debt_to_equity": 0,
-            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
+            "debt_to_equity": 0.09,
+            "description": "C3.ai, Inc. operates as an enterprise artificial intelligence application software company in North America, Europe, the Middle East, Africa, the Asia Pacific, and internationally. It offers C3 agenti..."
         },
-        "updated_at": "2026-12-02T16:56:03.704830"
-    },
-    "MCD": {
-        "data": {
-            "sector": "Consumer Cyclical",
-            "industry": "Restaurants",
-            "pe": 22.39,
-            "peg": 4.05,
-            "debt_to_equity": 0,
-            "description": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburg..."
-        },
-        "updated_at": "2026-12-02T16:56:08.221582"
-    },
-    "SNDK": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Computer Hardware",
-            "pe": 5.37,
-            "peg": 0,
-            "debt_to_equity": 0.01,
-            "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The co..."
-        },
-        "updated_at": "2026-12-02T16:56:12.657875"
-    },
-    "QQQ": {
-        "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 27.43,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index\u00ae, the adviser adjusts the securities from ti..."
-        },
-        "updated_at": "2026-12-02T16:56:17.156397"
+        "updated_at": "2026-12-03T12:32:19.893688"
     },
     "CRWD": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 1923.5,
+            "pe": 1993.75,
             "peg": 0,
             "debt_to_equity": 0.14,
             "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
         },
-        "updated_at": "2026-12-02T16:56:20.557814"
+        "updated_at": "2026-12-03T12:32:24.130493"
+    },
+    "PLTR": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 123.38,
+            "peg": 1.14,
+            "debt_to_equity": 0.02,
+            "description": "Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, an..."
+        },
+        "updated_at": "2026-12-03T12:32:28.884717"
+    },
+    "ALL": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Insurance - Property & Casualty",
+            "pe": 6.03,
+            "peg": 0.36,
+            "debt_to_equity": 0.23,
+            "description": "The Allstate Corporation, together with its subsidiaries, provides property and casualty, and other insurance products in the United States and Canada. It operates in four segments: Allstate Protectio..."
+        },
+        "updated_at": "2026-12-03T12:32:38.457627"
     }
 }
