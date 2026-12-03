@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-03T15:55:08.611604-05:00",
-  "session_open": true,
+  "checked_at": "2026-12-03T16:10:35.728364-05:00",
+  "session_open": false,
   "quotes": {
     "RY.TO": {
       "price": 267.83,
@@ -335,23 +335,11 @@
     "CSU": "2026-12-03",
     "T": "2026-12-03"
   },
-  "fresh": [],
-  "already_alerted": [
-    "ATD",
-    "CNQ",
-    "IFC",
-    "L",
-    "MFC",
-    "SHOP",
-    "T",
-    "TRI",
-    "VDY",
-    "XIT"
-  ],
+  "note": "Session closed. Nothing was fetched; last quotes and alerts kept.",
   "email": {
-    "at": "2026-12-03T15:55:08.611604-05:00",
+    "at": "2026-12-03T16:10:35.728364-05:00",
     "tickers": [],
-    "status": "nothing new in zone",
+    "status": "session closed",
     "channel": null,
     "error": null
   }
