@@ -1,15 +1,4 @@
 {
-    "CRWD": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 2263.5,
-            "peg": 0,
-            "debt_to_equity": 0.14,
-            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
-        },
-        "updated_at": "2026-12-03T21:04:55.047001"
-    },
     "NET": {
         "data": {
             "sector": "Technology",
@@ -19,72 +8,83 @@
             "debt_to_equity": 3.21,
             "description": "Cloudflare, Inc. operates as a cloud services provider that delivers a range of services to businesses worldwide. The company provides a cloud-based security solution to secure a range of combination ..."
         },
-        "updated_at": "2026-12-03T21:05:00.407373"
+        "updated_at": "2026-12-04T10:43:38.986980"
     },
-    "MDB": {
+    "CRM": {
         "data": {
             "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 174.51,
-            "peg": 0,
-            "debt_to_equity": 0.02,
-            "description": "MongoDB, Inc., together with its subsidiaries, provides general purpose database platform worldwide. The company offers MongoDB Atlas, a hosted multi-cloud database-as-a-service solution; MongoDB Ente..."
+            "industry": "Software - Application",
+            "pe": 16.73,
+            "peg": 0.39,
+            "debt_to_equity": 1.1,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-03T21:05:05.344685"
-    },
-    "OKTA": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 139.86,
-            "peg": 1.12,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
-        },
-        "updated_at": "2026-12-03T21:05:15.489399"
-    },
-    "GTLB": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
-        },
-        "updated_at": "2026-12-03T21:05:20.347841"
-    },
-    "COIN": {
-        "data": {
-            "sector": "Financial Services",
-            "industry": "Financial Data & Stock Exchanges",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0.49,
-            "description": "Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform ..."
-        },
-        "updated_at": "2026-12-03T21:05:25.294969"
+        "updated_at": "2026-12-04T10:43:43.197460"
     },
     "BAC": {
         "data": {
             "sector": "Financial Services",
             "industry": "Banks - Diversified",
-            "pe": 11.33,
+            "pe": 11.58,
             "peg": 2.5,
             "debt_to_equity": 0,
             "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
         },
-        "updated_at": "2026-12-03T21:05:30.292707"
+        "updated_at": "2026-12-04T10:43:47.150916"
+    },
+    "F": {
+        "data": {
+            "sector": "Consumer Cyclical",
+            "industry": "Auto Manufacturers",
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 4.48,
+            "description": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico,..."
+        },
+        "updated_at": "2026-12-04T10:43:51.183839"
+    },
+    "HOOD": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Capital Markets",
+            "pe": 34.69,
+            "peg": 0.4,
+            "debt_to_equity": 2.24,
+            "description": "Robinhood Markets, Inc. operates financial services platform in the United States. The company's platform allows users to invest in stocks, exchange-traded funds (ETFs), and American depository receip..."
+        },
+        "updated_at": "2026-12-04T10:43:55.097330"
+    },
+    "COST": {
+        "data": {
+            "sector": "Consumer Defensive",
+            "industry": "Discount Stores",
+            "pe": 52.89,
+            "peg": 4.04,
+            "debt_to_equity": 0.28,
+            "description": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Aus..."
+        },
+        "updated_at": "2026-12-04T10:43:59.006391"
     },
     "LVS": {
         "data": {
             "sector": "Consumer Cyclical",
             "industry": "Resorts & Casinos",
-            "pe": 15.55,
+            "pe": 14.59,
             "peg": 0.39,
             "debt_to_equity": 0,
             "description": "Las Vegas Sands Corp., together with its subsidiaries, owns, develops, and operates integrated resorts in Macao and Singapore. It owns and operates The Venetian Macao Resort Hotel, The Londoner Macao,..."
         },
-        "updated_at": "2026-12-03T21:05:35.248044"
+        "updated_at": "2026-12-04T10:44:08.133491"
+    },
+    "GOOG": {
+        "data": {
+            "sector": "Communication Services",
+            "industry": "Internet Content & Information",
+            "pe": 15.03,
+            "peg": 0.51,
+            "debt_to_equity": 0.22,
+            "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Clou..."
+        },
+        "updated_at": "2026-12-04T10:44:12.018518"
     }
 }
