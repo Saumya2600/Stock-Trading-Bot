@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-04T15:54:55.681463-05:00",
-  "session_open": true,
+  "checked_at": "2026-12-04T16:03:43.067268-05:00",
+  "session_open": false,
   "quotes": {
     "RY.TO": {
       "price": 269.22,
@@ -385,27 +385,11 @@
     "BMO": "2026-12-04",
     "NA": "2026-12-04"
   },
-  "fresh": [],
-  "already_alerted": [
-    "CNQ",
-    "IFC",
-    "NA",
-    "NTR",
-    "QQC",
-    "SHOP",
-    "VDY",
-    "VUN",
-    "XAW",
-    "XBAL",
-    "XEQT",
-    "XGRO",
-    "ZAG",
-    "ZQQ"
-  ],
+  "note": "Session closed. Nothing was fetched; last quotes and alerts kept.",
   "email": {
-    "at": "2026-12-04T15:54:55.681463-05:00",
+    "at": "2026-12-04T16:03:43.067268-05:00",
     "tickers": [],
-    "status": "nothing new in zone",
+    "status": "session closed",
     "channel": null,
     "error": null
   }
