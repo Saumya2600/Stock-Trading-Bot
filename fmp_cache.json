@@ -8,40 +8,40 @@
             "debt_to_equity": 0,
             "description": "Roblox Corporation operates an immersive platform for connection and communication in the United States and internationally. It offers Roblox Client, an application that allows users to explore immers..."
         },
-        "updated_at": "2026-12-08T07:11:27.588521"
+        "updated_at": "2026-12-08T12:32:30.674509"
     },
-    "ASML": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Semiconductor Equipment & Materials",
-            "pe": 32.81,
-            "peg": 1.56,
-            "debt_to_equity": 0.09,
-            "description": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography..."
-        },
-        "updated_at": "2026-12-08T07:11:31.732593"
-    },
-    "SPCX": {
-        "data": {
-            "sector": "Industrials",
-            "industry": "Aerospace & Defense",
-            "pe": 534.17,
-            "peg": 0,
-            "debt_to_equity": 0.22,
-            "description": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connec..."
-        },
-        "updated_at": "2026-12-08T07:11:35.688421"
-    },
-    "OKTA": {
+    "AI": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 125.75,
-            "peg": 1.23,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 0.08,
+            "description": "C3.ai, Inc. operates as an enterprise artificial intelligence application software company in North America, Europe, the Middle East, Africa, the Asia Pacific, and internationally. It offers C3 agenti..."
         },
-        "updated_at": "2026-12-08T07:11:39.693704"
+        "updated_at": "2026-12-08T12:32:35.702133"
+    },
+    "PATH": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 21.06,
+            "peg": 1.4,
+            "debt_to_equity": 0.04,
+            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
+        },
+        "updated_at": "2026-12-08T12:32:40.064195"
+    },
+    "CRM": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Application",
+            "pe": 16.4,
+            "peg": 0.37,
+            "debt_to_equity": 1.03,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
+        },
+        "updated_at": "2026-12-08T12:32:44.459124"
     },
     "CRWD": {
         "data": {
@@ -52,29 +52,7 @@
             "debt_to_equity": 0.14,
             "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
         },
-        "updated_at": "2026-12-08T07:11:48.917298"
-    },
-    "IBKR": {
-        "data": {
-            "sector": "Financial Services",
-            "industry": "Capital Markets",
-            "pe": 28.92,
-            "peg": 1.17,
-            "debt_to_equity": 1.54,
-            "description": "Interactive Brokers Group, Inc. operates as an automated electronic broker in the United States and internationally. The company engages in the execution, clearance, and settlement of trades in stocks..."
-        },
-        "updated_at": "2026-12-08T07:11:52.873147"
-    },
-    "ALL": {
-        "data": {
-            "sector": "Financial Services",
-            "industry": "Insurance - Property & Casualty",
-            "pe": 6.08,
-            "peg": 0.36,
-            "debt_to_equity": 0.23,
-            "description": "The Allstate Corporation, together with its subsidiaries, provides property and casualty, and other insurance products in the United States and Canada. It operates in four segments: Allstate Protectio..."
-        },
-        "updated_at": "2026-12-08T07:11:56.838658"
+        "updated_at": "2026-12-08T12:32:48.804719"
     },
     "NVDA": {
         "data": {
@@ -85,6 +63,28 @@
             "debt_to_equity": 0.14,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-08T07:12:00.787587"
+        "updated_at": "2026-12-08T12:32:53.240425"
+    },
+    "OKTA": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 125.75,
+            "peg": 1.23,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+        },
+        "updated_at": "2026-12-08T12:33:02.858155"
+    },
+    "BAC": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Banks - Diversified",
+            "pe": 11.11,
+            "peg": 2.44,
+            "debt_to_equity": 0,
+            "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
+        },
+        "updated_at": "2026-12-08T12:33:07.232197"
     }
 }
