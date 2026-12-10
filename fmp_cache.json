@@ -1,26 +1,4 @@
 {
-    "SO": {
-        "data": {
-            "sector": "Utilities",
-            "industry": "Utilities - Regulated Electric",
-            "pe": 21.58,
-            "peg": 2.33,
-            "debt_to_equity": 1.68,
-            "description": "The Southern Company, through its subsidiaries, engages in the sale of electricity. The company offers electric service to retail customers and wholesale customers; and energy-related products and ser..."
-        },
-        "updated_at": "2026-12-10T04:05:06.034323"
-    },
-    "PATH": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 21.28,
-            "peg": 1.28,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
-        },
-        "updated_at": "2026-12-10T04:05:10.801376"
-    },
     "CRM": {
         "data": {
             "sector": "Technology",
@@ -30,40 +8,7 @@
             "debt_to_equity": 1.03,
             "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-10T04:05:15.190769"
-    },
-    "GTLB": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
-        },
-        "updated_at": "2026-12-10T04:05:19.626615"
-    },
-    "SNDK": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Computer Hardware",
-            "pe": 6.05,
-            "peg": 0,
-            "debt_to_equity": 0.01,
-            "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The co..."
-        },
-        "updated_at": "2026-12-10T04:05:24.012664"
-    },
-    "SCHD": {
-        "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 18.97,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "To pursue its goal, the fund generally invests in stocks that are included in the index. The index is designed to measure the performance of high dividend yielding stocks issued by U.S. companies that..."
-        },
-        "updated_at": "2026-12-10T04:05:28.385241"
+        "updated_at": "2026-12-10T09:49:20.816875"
     },
     "CRWD": {
         "data": {
@@ -74,17 +19,72 @@
             "debt_to_equity": 0.14,
             "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
         },
-        "updated_at": "2026-12-10T04:05:33.059946"
+        "updated_at": "2026-12-10T09:49:24.942756"
     },
-    "OKTA": {
+    "NVDA": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Semiconductors",
+            "pe": 13.95,
+            "peg": 0.16,
+            "debt_to_equity": 0.14,
+            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
+        },
+        "updated_at": "2026-12-10T09:49:28.817492"
+    },
+    "SO": {
+        "data": {
+            "sector": "Utilities",
+            "industry": "Utilities - Regulated Electric",
+            "pe": 21.58,
+            "peg": 2.33,
+            "debt_to_equity": 1.68,
+            "description": "The Southern Company, through its subsidiaries, engages in the sale of electricity. The company offers electric service to retail customers and wholesale customers; and energy-related products and ser..."
+        },
+        "updated_at": "2026-12-10T09:49:32.706748"
+    },
+    "ON": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Semiconductors",
+            "pe": 38.85,
+            "peg": 16.62,
+            "debt_to_equity": 0.62,
+            "description": "ON Semiconductor Corporation provides intelligent sensing and power solutions in Hong Kong, Singapore, the United Kingdom, the United States, and internationally. It operates through three segments: P..."
+        },
+        "updated_at": "2026-12-10T09:49:36.613471"
+    },
+    "AI": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 93.11,
-            "peg": 1.21,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 0.08,
+            "description": "C3.ai, Inc. operates as an enterprise artificial intelligence application software company in North America, Europe, the Middle East, Africa, the Asia Pacific, and internationally. It offers C3 agenti..."
         },
-        "updated_at": "2026-12-10T04:05:42.801234"
+        "updated_at": "2026-12-10T09:49:40.510948"
+    },
+    "PATH": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 21.28,
+            "peg": 1.28,
+            "debt_to_equity": 0.04,
+            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
+        },
+        "updated_at": "2026-12-10T09:49:49.651273"
+    },
+    "TQQQ": {
+        "data": {
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 24.03,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "The fund invests in financial instruments that ProShare Advisors believes, in combination, should produce daily returns consistent with the Daily Target. The index is designed to measure the performan..."
+        },
+        "updated_at": "2026-12-10T09:49:53.767650"
     }
 }
