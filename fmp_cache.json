@@ -8,7 +8,40 @@
             "debt_to_equity": 0.15,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-11T10:59:42.708917"
+        "updated_at": "2026-12-11T12:32:14.246481"
+    },
+    "OKTA": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 106.67,
+            "peg": 1.11,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+        },
+        "updated_at": "2026-12-11T12:32:18.367698"
+    },
+    "ADBE": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Application",
+            "pe": 11.17,
+            "peg": 1.46,
+            "debt_to_equity": 0.54,
+            "description": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. T..."
+        },
+        "updated_at": "2026-12-11T12:32:22.411914"
+    },
+    "PANW": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 770.39,
+            "peg": 15.24,
+            "debt_to_equity": 0.09,
+            "description": "Palo Alto Networks, Inc. provides cybersecurity solutions in the Americas, Europe, the Middle East, Africa, the Asia Pacific, and Japan. It offers Prisma Access, a secure access service edge solution;..."
+        },
+        "updated_at": "2026-12-11T12:32:26.528301"
     },
     "GTLB": {
         "data": {
@@ -19,72 +52,39 @@
             "debt_to_equity": 0,
             "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
         },
-        "updated_at": "2026-12-11T10:59:47.204837"
-    },
-    "AI": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0.09,
-            "description": "C3.ai, Inc. operates as an enterprise artificial intelligence application software company in North America, Europe, the Middle East, Africa, the Asia Pacific, and internationally. It offers C3 agenti..."
-        },
-        "updated_at": "2026-12-11T10:59:51.667246"
-    },
-    "UI": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Communication Equipment",
-            "pe": 40.9,
-            "peg": 3.1,
-            "debt_to_equity": 0.05,
-            "description": "Ubiquiti Inc. engages in the development of networking technology for service providers, enterprises, and consumers in North America, Europe, the Middle East, Africa, Asia Pacific, South America. The ..."
-        },
-        "updated_at": "2026-12-11T10:59:56.031595"
-    },
-    "PATH": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 19.0,
-            "peg": 1.26,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
-        },
-        "updated_at": "2026-12-11T11:00:00.328131"
-    },
-    "CRM": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Application",
-            "pe": 14.84,
-            "peg": 0.36,
-            "debt_to_equity": 1.03,
-            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
-        },
-        "updated_at": "2026-12-11T11:00:04.651930"
-    },
-    "GE": {
-        "data": {
-            "sector": "Industrials",
-            "industry": "Aerospace & Defense",
-            "pe": 38.29,
-            "peg": 1.12,
-            "debt_to_equity": 1.16,
-            "description": "General Electric Company, doing business as GE Aerospace, designs and produces commercial and defense aircraft engines, integrated engine components, electric power, and aircraft systems. The company ..."
-        },
-        "updated_at": "2026-12-11T11:00:09.081549"
+        "updated_at": "2026-12-11T12:32:30.473282"
     },
     "BAC": {
         "data": {
             "sector": "Financial Services",
             "industry": "Banks - Diversified",
-            "pe": 11.11,
+            "pe": 10.84,
             "peg": 2.39,
             "debt_to_equity": 0,
             "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
         },
-        "updated_at": "2026-12-11T11:00:18.767488"
+        "updated_at": "2026-12-11T12:32:39.618435"
+    },
+    "YOU": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Application",
+            "pe": 32.34,
+            "peg": 0.75,
+            "debt_to_equity": 0.83,
+            "description": "Clear Secure, Inc. operates a secure identity platform under the CLEAR brand name primarily in the United States. It provides secure identity platform, a multi-layered infrastructure consisting of fro..."
+        },
+        "updated_at": "2026-12-11T12:32:43.579051"
+    },
+    "COST": {
+        "data": {
+            "sector": "Consumer Defensive",
+            "industry": "Discount Stores",
+            "pe": 51.36,
+            "peg": 4.07,
+            "debt_to_equity": 0.28,
+            "description": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Aus..."
+        },
+        "updated_at": "2026-12-11T12:32:47.507927"
     }
 }
