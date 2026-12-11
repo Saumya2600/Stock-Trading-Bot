@@ -1,80 +1,58 @@
 {
-    "CRM": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Application",
-            "pe": 15.3,
-            "peg": 0.36,
-            "debt_to_equity": 1.03,
-            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
-        },
-        "updated_at": "2026-12-10T12:32:07.759607"
-    },
-    "LULU": {
-        "data": {
-            "sector": "Consumer Cyclical",
-            "industry": "Apparel Retail",
-            "pe": 8.5,
-            "peg": 0.6,
-            "debt_to_equity": 0.46,
-            "description": "lululemon athletica inc., together with its subsidiaries, designs, distributes, and retails technical athletic apparel, footwear, and accessories for women and men under the lululemon brand in the Uni..."
-        },
-        "updated_at": "2026-12-10T12:32:12.308400"
-    },
     "NVDA": {
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 13.95,
-            "peg": 0.16,
+            "pe": 13.49,
+            "peg": 0.15,
             "debt_to_equity": 0.14,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-10T12:32:16.526224"
+        "updated_at": "2026-12-11T06:34:05.685390"
+    },
+    "BAC": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Banks - Diversified",
+            "pe": 10.84,
+            "peg": 2.39,
+            "debt_to_equity": 0,
+            "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
+        },
+        "updated_at": "2026-12-11T06:34:09.868032"
+    },
+    "PL": {
+        "data": {
+            "sector": "Industrials",
+            "industry": "Aerospace & Defense",
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 0.88,
+            "description": "Planet Labs PBC engages in the design, construction, and launch of constellations of satellites with the intent of providing high-cadence geospatial data delivered to customers through an online platf..."
+        },
+        "updated_at": "2026-12-11T06:34:13.790815"
     },
     "PATH": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 21.28,
-            "peg": 1.28,
+            "pe": 19.0,
+            "peg": 1.26,
             "debt_to_equity": 0.04,
             "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
         },
-        "updated_at": "2026-12-10T12:32:20.748327"
+        "updated_at": "2026-12-11T06:34:22.933513"
     },
-    "OKTA": {
+    "SOXL": {
         "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 93.11,
-            "peg": 1.21,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 18.38,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "The fund invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily levera..."
         },
-        "updated_at": "2026-12-10T12:32:24.963652"
-    },
-    "CHWY": {
-        "data": {
-            "sector": "Consumer Cyclical",
-            "industry": "Internet Retail",
-            "pe": 31.78,
-            "peg": 0.31,
-            "debt_to_equity": 3.7,
-            "description": "Chewy, Inc., together with its subsidiaries, engages in the e-commerce business in the United States. It offers pet food and treats, pet supplies and pet medications, and other pet-health products, as..."
-        },
-        "updated_at": "2026-12-10T12:32:29.157413"
-    },
-    "MSFT": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 23.9,
-            "peg": 1.43,
-            "debt_to_equity": 0.28,
-            "description": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applicat..."
-        },
-        "updated_at": "2026-12-10T12:32:33.432310"
+        "updated_at": "2026-12-11T06:34:26.854007"
     },
     "GTLB": {
         "data": {
@@ -85,6 +63,28 @@
             "debt_to_equity": 0,
             "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
         },
-        "updated_at": "2026-12-10T12:32:37.660787"
+        "updated_at": "2026-12-11T06:34:31.055573"
+    },
+    "SOXX": {
+        "data": {
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 22.25,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "The fund generally will invest at least 80% of its assets in the component securities of its index and in investments that have economic characteristics that are substantially identical to the compone..."
+        },
+        "updated_at": "2026-12-11T06:34:35.032157"
+    },
+    "BA": {
+        "data": {
+            "sector": "Industrials",
+            "industry": "Aerospace & Defense",
+            "pe": 16.31,
+            "peg": 0,
+            "debt_to_equity": 7.39,
+            "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space fli..."
+        },
+        "updated_at": "2026-12-11T06:34:38.968452"
     }
 }
