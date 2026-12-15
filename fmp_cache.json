@@ -8,51 +8,7 @@
             "debt_to_equity": 0.15,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-15T10:46:41.963356"
-    },
-    "OKTA": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 87.65,
-            "peg": 1.04,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
-        },
-        "updated_at": "2026-12-15T10:46:46.504052"
-    },
-    "GLD": {
-        "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "The Trust holds gold bars and from time to time, issues Baskets in exchange for deposits of gold and distributes gold in connection with redemptions of Baskets. The investment objective of the Trust i..."
-        },
-        "updated_at": "2026-12-15T10:46:51.184374"
-    },
-    "GOOG": {
-        "data": {
-            "sector": "Communication Services",
-            "industry": "Internet Content & Information",
-            "pe": 13.74,
-            "peg": 0.46,
-            "debt_to_equity": 0.22,
-            "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Clou..."
-        },
-        "updated_at": "2026-12-15T10:46:55.452855"
-    },
-    "CRWD": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 1894.5,
-            "peg": 0,
-            "debt_to_equity": 0.14,
-            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
-        },
-        "updated_at": "2026-12-15T10:46:59.683782"
+        "updated_at": "2026-12-15T12:32:30.474075"
     },
     "CRM": {
         "data": {
@@ -63,28 +19,72 @@
             "debt_to_equity": 1.03,
             "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-15T10:47:03.908161"
+        "updated_at": "2026-12-15T12:32:35.374263"
     },
-    "BA": {
+    "CSV": {
         "data": {
-            "sector": "Industrials",
-            "industry": "Aerospace & Defense",
-            "pe": 15.6,
+            "sector": "Consumer Cyclical",
+            "industry": "Personal Services",
+            "pe": 9.81,
+            "peg": 0.7,
+            "debt_to_equity": 1.87,
+            "description": "Carriage Services, Inc. provides funeral and cemetery services, and merchandise in the United States. It operates through two segments, Funeral Home Operations and Cemetery Operations. The Funeral Hom..."
+        },
+        "updated_at": "2026-12-15T12:32:39.770872"
+    },
+    "OKTA": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 87.65,
+            "peg": 1.04,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+        },
+        "updated_at": "2026-12-15T12:32:44.226467"
+    },
+    "PATH": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 18.78,
+            "peg": 1.11,
+            "debt_to_equity": 0.04,
+            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
+        },
+        "updated_at": "2026-12-15T12:32:48.609194"
+    },
+    "GLD": {
+        "data": {
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 0,
             "peg": 0,
-            "debt_to_equity": 7.39,
-            "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space fli..."
-        },
-        "updated_at": "2026-12-15T10:47:08.141547"
-    },
-    "BAC": {
-        "data": {
-            "sector": "Financial Services",
-            "industry": "Banks - Diversified",
-            "pe": 10.56,
-            "peg": 2.33,
             "debt_to_equity": 0,
-            "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
+            "description": "The Trust holds gold bars and from time to time, issues Baskets in exchange for deposits of gold and distributes gold in connection with redemptions of Baskets. The investment objective of the Trust i..."
         },
-        "updated_at": "2026-12-15T10:47:17.659966"
+        "updated_at": "2026-12-15T12:32:52.988116"
+    },
+    "GOOGL": {
+        "data": {
+            "sector": "Communication Services",
+            "industry": "Internet Content & Information",
+            "pe": 13.92,
+            "peg": 0.47,
+            "debt_to_equity": 0.22,
+            "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Clou..."
+        },
+        "updated_at": "2026-12-15T12:32:57.444984"
+    },
+    "CRWD": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 1894.5,
+            "peg": 0,
+            "debt_to_equity": 0.14,
+            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
+        },
+        "updated_at": "2026-12-15T12:33:07.077624"
     }
 }
