@@ -3,88 +3,88 @@
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 13.7,
+            "pe": 13.28,
             "peg": 0.14,
             "debt_to_equity": 0.15,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-14T12:32:14.326894"
+        "updated_at": "2026-12-15T10:46:41.963356"
     },
-    "RKLB": {
+    "OKTA": {
         "data": {
-            "sector": "Industrials",
-            "industry": "Aerospace & Defense",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0.02,
-            "description": "Rocket Lab Corporation, a space company, provides launch services and space systems solutions in the United States, Canada, Japan, and internationally. The company operates through launch services and..."
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 87.65,
+            "peg": 1.04,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
         },
-        "updated_at": "2026-12-14T12:32:18.831923"
+        "updated_at": "2026-12-15T10:46:46.504052"
     },
-    "VTI": {
+    "GLD": {
         "data": {
             "sector": "Unknown",
             "industry": "Unknown",
-            "pe": 21.38,
+            "pe": 0,
             "peg": 0,
             "debt_to_equity": 0,
-            "description": "The fund manager employs an indexing investment approach designed to track the performance of the CRSP U.S. Total Market Index (the \u201cTarget Index\u201d), which represents 100% of the investable U.S. stock ..."
+            "description": "The Trust holds gold bars and from time to time, issues Baskets in exchange for deposits of gold and distributes gold in connection with redemptions of Baskets. The investment objective of the Trust i..."
         },
-        "updated_at": "2026-12-14T12:32:23.134989"
+        "updated_at": "2026-12-15T10:46:51.184374"
     },
-    "GOOGL": {
+    "GOOG": {
         "data": {
             "sector": "Communication Services",
             "industry": "Internet Content & Information",
-            "pe": 14.04,
-            "peg": 0.47,
+            "pe": 13.74,
+            "peg": 0.46,
             "debt_to_equity": 0.22,
             "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Clou..."
         },
-        "updated_at": "2026-12-14T12:32:27.376941"
+        "updated_at": "2026-12-15T10:46:55.452855"
     },
     "CRWD": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 1928.33,
+            "pe": 1894.5,
             "peg": 0,
             "debt_to_equity": 0.14,
             "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
         },
-        "updated_at": "2026-12-14T12:32:31.660248"
-    },
-    "ASTS": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Communication Equipment",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 1.9,
-            "description": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States. The company provides a cellular broadband network in space to..."
-        },
-        "updated_at": "2026-12-14T12:32:35.869866"
+        "updated_at": "2026-12-15T10:46:59.683782"
     },
     "CRM": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Application",
-            "pe": 14.67,
+            "pe": 14.66,
             "peg": 0.33,
             "debt_to_equity": 1.03,
             "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-14T12:32:40.081696"
+        "updated_at": "2026-12-15T10:47:03.908161"
     },
-    "PATH": {
+    "BA": {
         "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 18.57,
-            "peg": 1.11,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
+            "sector": "Industrials",
+            "industry": "Aerospace & Defense",
+            "pe": 15.6,
+            "peg": 0,
+            "debt_to_equity": 7.39,
+            "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space fli..."
         },
-        "updated_at": "2026-12-14T12:32:49.582289"
+        "updated_at": "2026-12-15T10:47:08.141547"
+    },
+    "BAC": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Banks - Diversified",
+            "pe": 10.56,
+            "peg": 2.33,
+            "debt_to_equity": 0,
+            "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
+        },
+        "updated_at": "2026-12-15T10:47:17.659966"
     }
 }
