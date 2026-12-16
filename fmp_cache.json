@@ -1,90 +1,90 @@
 {
-    "NVDA": {
+    "PAYX": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Application",
+            "pe": 21.82,
+            "peg": 2.57,
+            "debt_to_equity": 1.25,
+            "description": "Paychex, Inc., together with its subsidiaries, provides human capital management solutions (HCM) for human resources, payroll processing, employee benefits, and insurance services for small to medium-..."
+        },
+        "updated_at": "2026-12-16T21:41:09.922397"
+    },
+    "BA": {
+        "data": {
+            "sector": "Industrials",
+            "industry": "Aerospace & Defense",
+            "pe": 15.63,
+            "peg": 0,
+            "debt_to_equity": 7.39,
+            "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space fli..."
+        },
+        "updated_at": "2026-12-16T21:41:14.106240"
+    },
+    "IT": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Information Technology Services",
+            "pe": 12.88,
+            "peg": 1.08,
+            "debt_to_equity": 0,
+            "description": "Gartner, Inc. provides business and technology insights to support decision-making and performance on an organization's mission-critical priorities in the United States, Canada, Europe, the Middle Eas..."
+        },
+        "updated_at": "2026-12-16T21:41:23.361358"
+    },
+    "BAC": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Banks - Diversified",
+            "pe": 10.69,
+            "peg": 2.28,
+            "debt_to_equity": 0,
+            "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
+        },
+        "updated_at": "2026-12-16T21:41:27.305020"
+    },
+    "AXP": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Credit Services",
+            "pe": 16.29,
+            "peg": 1.29,
+            "debt_to_equity": 1.68,
+            "description": "American Express Company, together with its subsidiaries, operates as an integrated payments company in the United States, Europe, the Middle East and Africa, the Asia Pacific, Australia, New Zealand,..."
+        },
+        "updated_at": "2026-12-16T21:41:31.253318"
+    },
+    "AMZN": {
+        "data": {
+            "sector": "Consumer Cyclical",
+            "industry": "Internet Retail",
+            "pe": 19.91,
+            "peg": 0.55,
+            "debt_to_equity": 0.5,
+            "description": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates t..."
+        },
+        "updated_at": "2026-12-16T21:41:35.359581"
+    },
+    "AVO": {
+        "data": {
+            "sector": "Consumer Defensive",
+            "industry": "Food Distribution",
+            "pe": 365.67,
+            "peg": 516.29,
+            "debt_to_equity": 0.65,
+            "description": "Mission Produce, Inc. engages in the sourcing, farming, packaging, marketing, and distribution of avocados, mangoes, and blueberries to food retailers, wholesalers, and foodservice customers in the Un..."
+        },
+        "updated_at": "2026-12-16T21:41:39.273743"
+    },
+    "ON": {
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 13.28,
-            "peg": 0.14,
-            "debt_to_equity": 0.15,
-            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
+            "pe": 38.25,
+            "peg": 15.86,
+            "debt_to_equity": 0.62,
+            "description": "ON Semiconductor Corporation provides intelligent sensing and power solutions in Hong Kong, Singapore, the United Kingdom, the United States, and internationally. It operates through three segments: P..."
         },
-        "updated_at": "2026-12-16T12:32:29.169303"
-    },
-    "CRWD": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 1931.25,
-            "peg": 0,
-            "debt_to_equity": 0.14,
-            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
-        },
-        "updated_at": "2026-12-16T12:32:34.260319"
-    },
-    "SOXS": {
-        "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "The fund invests at least 80% of the fund\u2019s net assets in financial instruments, that, in combination, provide 3X daily inverse (opposite) or short exposure to the index or to ETFs that track the inde..."
-        },
-        "updated_at": "2026-12-16T12:32:38.615799"
-    },
-    "GOOGL": {
-        "data": {
-            "sector": "Communication Services",
-            "industry": "Internet Content & Information",
-            "pe": 13.71,
-            "peg": 0.47,
-            "debt_to_equity": 0.22,
-            "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Clou..."
-        },
-        "updated_at": "2026-12-16T12:32:42.973288"
-    },
-    "ALL": {
-        "data": {
-            "sector": "Financial Services",
-            "industry": "Insurance - Property & Casualty",
-            "pe": 5.59,
-            "peg": 0.34,
-            "debt_to_equity": 0.23,
-            "description": "The Allstate Corporation, together with its subsidiaries, provides property and casualty, and other insurance products in the United States and Canada. It operates in four segments: Allstate Protectio..."
-        },
-        "updated_at": "2026-12-16T12:32:47.303644"
-    },
-    "VT": {
-        "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 17.82,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "The fund employs an indexing investment approach designed to track the performance of the FTSE Global All Cap Index. It invests by sampling the target index, meaning that it holds a range of securitie..."
-        },
-        "updated_at": "2026-12-16T12:32:57.218037"
-    },
-    "NET": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 3.21,
-            "description": "Cloudflare, Inc. operates as a cloud services provider that delivers a range of services to businesses worldwide. The company provides a cloud-based security solution to secure a range of combination ..."
-        },
-        "updated_at": "2026-12-16T12:33:01.517068"
-    },
-    "PATH": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 18.83,
-            "peg": 1.13,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
-        },
-        "updated_at": "2026-12-16T12:33:05.826889"
+        "updated_at": "2026-12-16T21:41:43.175362"
     }
 }
