@@ -8,83 +8,83 @@
             "debt_to_equity": 0.15,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-16T06:29:48.360735"
+        "updated_at": "2026-12-16T09:33:42.050234"
     },
-    "COIN": {
+    "ALL": {
         "data": {
             "sector": "Financial Services",
-            "industry": "Financial Data & Stock Exchanges",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0.49,
-            "description": "Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform ..."
+            "industry": "Insurance - Property & Casualty",
+            "pe": 5.62,
+            "peg": 0.34,
+            "debt_to_equity": 0.23,
+            "description": "The Allstate Corporation, together with its subsidiaries, provides property and casualty, and other insurance products in the United States and Canada. It operates in four segments: Allstate Protectio..."
         },
-        "updated_at": "2026-12-16T06:29:58.567022"
+        "updated_at": "2026-12-16T09:33:46.272853"
     },
-    "PATH": {
+    "OKTA": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 18.45,
-            "peg": 1.13,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
+            "pe": 112.25,
+            "peg": 1.04,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
         },
-        "updated_at": "2026-12-16T06:30:02.901432"
+        "updated_at": "2026-12-16T09:33:50.230784"
     },
-    "SOXS": {
-        "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "The fund invests at least 80% of the fund\u2019s net assets in financial instruments, that, in combination, provide 3X daily inverse (opposite) or short exposure to the index or to ETFs that track the inde..."
-        },
-        "updated_at": "2026-12-16T06:30:07.410032"
-    },
-    "BA": {
-        "data": {
-            "sector": "Industrials",
-            "industry": "Aerospace & Defense",
-            "pe": 15.5,
-            "peg": 0,
-            "debt_to_equity": 7.39,
-            "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space fli..."
-        },
-        "updated_at": "2026-12-16T06:30:11.835472"
-    },
-    "JPM": {
+    "BAC": {
         "data": {
             "sector": "Financial Services",
             "industry": "Banks - Diversified",
-            "pe": 12.18,
-            "peg": 1.44,
+            "pe": 10.55,
+            "peg": 2.28,
             "debt_to_equity": 0,
-            "description": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. ..."
+            "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
         },
-        "updated_at": "2026-12-16T06:30:16.557500"
+        "updated_at": "2026-12-16T09:33:54.280578"
     },
-    "F": {
+    "MU": {
         "data": {
-            "sector": "Consumer Cyclical",
-            "industry": "Auto Manufacturers",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 4.48,
-            "description": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico,..."
+            "sector": "Technology",
+            "industry": "Semiconductors",
+            "pe": 10.0,
+            "peg": 0.14,
+            "debt_to_equity": 0.04,
+            "description": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internation..."
         },
-        "updated_at": "2026-12-16T06:30:21.152852"
+        "updated_at": "2026-12-16T09:33:58.239216"
     },
-    "CRM": {
+    "YOU": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Application",
-            "pe": 14.36,
-            "peg": 0.33,
-            "debt_to_equity": 1.03,
-            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
+            "pe": 31.32,
+            "peg": 0.68,
+            "debt_to_equity": 0.83,
+            "description": "Clear Secure, Inc. operates a secure identity platform under the CLEAR brand name primarily in the United States. It provides secure identity platform, a multi-layered infrastructure consisting of fro..."
         },
-        "updated_at": "2026-12-16T06:30:24.673556"
+        "updated_at": "2026-12-16T09:34:02.182799"
+    },
+    "ORCL": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 16.82,
+            "peg": 1.52,
+            "debt_to_equity": 2.11,
+            "description": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various clo..."
+        },
+        "updated_at": "2026-12-16T09:34:06.153413"
+    },
+    "GS": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Capital Markets",
+            "pe": 11.13,
+            "peg": 4.05,
+            "debt_to_equity": 7.56,
+            "description": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middl..."
+        },
+        "updated_at": "2026-12-16T09:34:10.134172"
     }
 }
