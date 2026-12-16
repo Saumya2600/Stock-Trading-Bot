@@ -3,88 +3,88 @@
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 12.99,
+            "pe": 12.81,
             "peg": 0.14,
             "debt_to_equity": 0.15,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-15T15:31:23.278460"
+        "updated_at": "2026-12-16T06:29:48.360735"
     },
-    "NFLX": {
+    "COIN": {
         "data": {
-            "sector": "Communication Services",
-            "industry": "Entertainment",
-            "pe": 16.78,
-            "peg": 0.67,
-            "debt_to_equity": 0.6,
-            "description": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It al..."
+            "sector": "Financial Services",
+            "industry": "Financial Data & Stock Exchanges",
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 0.49,
+            "description": "Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform ..."
         },
-        "updated_at": "2026-12-15T15:31:28.126944"
+        "updated_at": "2026-12-16T06:29:58.567022"
     },
-    "CRM": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Application",
-            "pe": 14.5,
-            "peg": 0.33,
-            "debt_to_equity": 1.03,
-            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
-        },
-        "updated_at": "2026-12-15T15:31:32.458913"
-    },
-    "OKTA": {
+    "PATH": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 109.21,
-            "peg": 1.04,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+            "pe": 18.45,
+            "peg": 1.13,
+            "debt_to_equity": 0.04,
+            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
         },
-        "updated_at": "2026-12-15T15:31:36.807749"
+        "updated_at": "2026-12-16T06:30:02.901432"
     },
-    "FCF": {
+    "SOXS": {
         "data": {
-            "sector": "Financial Services",
-            "industry": "Banks - Regional",
-            "pe": 10.51,
-            "peg": 2.3,
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 0,
+            "peg": 0,
             "debt_to_equity": 0,
-            "description": "First Commonwealth Financial Corporation, a financial holding company, provides various consumer and commercial banking products and services in the United States. The company's consumer services incl..."
+            "description": "The fund invests at least 80% of the fund\u2019s net assets in financial instruments, that, in combination, provide 3X daily inverse (opposite) or short exposure to the index or to ETFs that track the inde..."
         },
-        "updated_at": "2026-12-15T15:31:46.448858"
+        "updated_at": "2026-12-16T06:30:07.410032"
     },
     "BA": {
         "data": {
             "sector": "Industrials",
             "industry": "Aerospace & Defense",
-            "pe": 15.62,
+            "pe": 15.5,
             "peg": 0,
             "debt_to_equity": 7.39,
             "description": "The Boeing Company, together with its subsidiaries, designs, develops, manufactures, sells, services, and supports commercial jetliners, military aircraft, satellites, missile defense, human space fli..."
         },
-        "updated_at": "2026-12-15T15:31:50.894924"
+        "updated_at": "2026-12-16T06:30:11.835472"
     },
-    "GS": {
+    "JPM": {
         "data": {
             "sector": "Financial Services",
-            "industry": "Capital Markets",
-            "pe": 11.11,
-            "peg": 4.05,
-            "debt_to_equity": 7.56,
-            "description": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middl..."
+            "industry": "Banks - Diversified",
+            "pe": 12.18,
+            "peg": 1.44,
+            "debt_to_equity": 0,
+            "description": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. ..."
         },
-        "updated_at": "2026-12-15T15:31:55.295270"
+        "updated_at": "2026-12-16T06:30:16.557500"
     },
-    "INTC": {
+    "F": {
         "data": {
-            "sector": "Technology",
-            "industry": "Semiconductors",
+            "sector": "Consumer Cyclical",
+            "industry": "Auto Manufacturers",
             "pe": 0,
             "peg": 0,
-            "debt_to_equity": 0.38,
-            "description": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates ..."
+            "debt_to_equity": 4.48,
+            "description": "Ford Motor Company develops, delivers, and services Ford trucks, sport utility vehicles, commercial vans and cars, and Lincoln luxury vehicles in the United States, Canada, the United Kingdom, Mexico,..."
         },
-        "updated_at": "2026-12-15T15:31:59.661346"
+        "updated_at": "2026-12-16T06:30:21.152852"
+    },
+    "CRM": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Application",
+            "pe": 14.36,
+            "peg": 0.33,
+            "debt_to_equity": 1.03,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
+        },
+        "updated_at": "2026-12-16T06:30:24.673556"
     }
 }
