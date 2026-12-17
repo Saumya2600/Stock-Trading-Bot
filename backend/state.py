@@ -25,20 +25,20 @@ import os
 import json
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-BACKEND_DIR = os.path.join(BASE_DIR, "backend")
+DATA_DIR = os.path.join(BASE_DIR, "data")
 FRONTEND_PUBLIC_DIR = os.path.join(BASE_DIR, "frontend", "public")
 
-REPORTS_FILE = os.path.join(BASE_DIR, "reports.json")
-BACKEND_REPORTS_FILE = os.path.join(BACKEND_DIR, "reports.json")
-FMP_CACHE_FILE = os.path.join(BASE_DIR, "fmp_cache.json")
-STATE_FILE = os.path.join(BASE_DIR, "app_state.json")
-REDDIT_CACHE_FILE = os.path.join(BASE_DIR, "reddit_cache.json")
-LOW_CACHE_FILE = os.path.join(BASE_DIR, "low_cache.json")
-LONGTERM_PICKS_FILE = os.path.join(BASE_DIR, "longterm_picks.json")
-OVERNIGHT_ANALYSIS_FILE = os.path.join(BASE_DIR, "overnight_analysis.json")
+REPORTS_FILE = os.path.join(DATA_DIR, "reports.json")
+FMP_CACHE_FILE = os.path.join(DATA_DIR, "fmp_cache.json")
+STATE_FILE = os.path.join(DATA_DIR, "app_state.json")
+REDDIT_CACHE_FILE = os.path.join(DATA_DIR, "reddit_cache.json")
+LOW_CACHE_FILE = os.path.join(DATA_DIR, "low_cache.json")
+LONGTERM_PICKS_FILE = os.path.join(DATA_DIR, "longterm_picks.json")
+OVERNIGHT_ANALYSIS_FILE = os.path.join(DATA_DIR, "overnight_analysis.json")
 
 def save_json(obj, path):
     try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
         with open(path, "w") as f:
             json.dump(obj, f, indent=4)
     except Exception as e:
@@ -81,7 +81,6 @@ def load_fmp_cache():
 
 def save_reports():
     save_json(research_reports, REPORTS_FILE)
-    save_json(research_reports, BACKEND_REPORTS_FILE)
     public_path = os.path.join(FRONTEND_PUBLIC_DIR, os.path.basename(REPORTS_FILE))
     save_json(research_reports, public_path)
 
@@ -117,9 +116,8 @@ def load_low_cache():
 
 def save_longterm_picks():
     save_json(longterm_data, LONGTERM_PICKS_FILE)
-    public_path = os.path.join("..", "frontend", "public", LONGTERM_PICKS_FILE)
-    if os.path.exists(os.path.dirname(public_path)):
-        save_json(longterm_data, public_path)
+    public_path = os.path.join(FRONTEND_PUBLIC_DIR, os.path.basename(LONGTERM_PICKS_FILE))
+    save_json(longterm_data, public_path)
 
 def load_longterm_picks():
     global longterm_data

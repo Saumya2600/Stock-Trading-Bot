@@ -1,8 +1,11 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import { CalendarDays, ExternalLink, Moon, RefreshCw, ShieldCheck, TrendingUp } from 'lucide-react';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || '';
-const STATIC_BACKEND = !API_BASE || API_BASE.includes('githubusercontent.com');
+const API_BASE_RAW = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+const STATIC_BACKEND = !API_BASE_RAW || API_BASE_RAW.includes('githubusercontent.com');
+const API_BASE = API_BASE_RAW.includes('githubusercontent.com') && !API_BASE_RAW.endsWith('/data')
+  ? `${API_BASE_RAW}/data`
+  : API_BASE_RAW;
 const GREEN = 'var(--primary)';
 const RED = 'var(--secondary)';
 const AMBER = 'var(--warning)';

@@ -2,12 +2,14 @@
 import sys
 import os
 
-backend_path = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'backend')
+root_path = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+backend_path = os.path.join(root_path, 'backend')
+data_path = os.path.join(root_path, 'data')
 sys.path.insert(0, backend_path)
 
 print("[DEBUG] Starting trade runner...")
 print(f"[DEBUG] Backend path: {backend_path}")
-print(f"[DEBUG] Files exist: reports={os.path.exists(os.path.join(backend_path, 'reports.json'))}, state={os.path.exists(os.path.join(backend_path, 'app_state.json'))}")
+print(f"[DEBUG] Files exist: reports={os.path.exists(os.path.join(data_path, 'reports.json'))}, state={os.path.exists(os.path.join(data_path, 'app_state.json'))}")
 
 try:
     from utils import safe_print, is_market_open

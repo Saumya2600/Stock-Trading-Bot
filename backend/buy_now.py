@@ -89,7 +89,11 @@ def place_market_buy(symbol, qty):
     return r.status_code, r.json()
 
 def load_reports():
-    path = os.path.join(os.path.dirname(__file__), "reports.json")
+    path = os.path.join(
+        os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+        "data",
+        "reports.json",
+    )
     with open(path) as f:
         return json.load(f)
 

@@ -18,8 +18,7 @@ PAPER_API_BASE = "https://paper-api.alpaca.markets/v2"
 CONFIRMATION = "RESET PAPER"
 ROOT_DIR = Path(__file__).resolve().parents[1]
 STATE_PATHS = (
-    ROOT_DIR / "app_state.json",
-    ROOT_DIR / "backend" / "app_state.json",
+    ROOT_DIR / "data" / "app_state.json",
     ROOT_DIR / "frontend" / "public" / "app_state.json",
 )
 

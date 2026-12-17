@@ -48,7 +48,11 @@ def health_check():
 _DATA_SOURCE = os.getenv(
     "DATA_SOURCE_URL",
     "https://raw.githubusercontent.com/Saumya2600/Stock-Trading-Bot/main",
-)
+).rstrip("/")
+if not _DATA_SOURCE.endswith("/data"):
+    _DATA_SOURCE = f"{_DATA_SOURCE}/data"
+_REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_DATA_DIR = os.path.join(_REPO_ROOT, "data")
 _CACHE_TTL_SECONDS = 60
 _remote_cache = {}
 
@@ -70,9 +74,7 @@ def _committed_json(filename):
 
     # Last resort: the copy in this checkout, which a redeploy keeps fresh.
     try:
-        local = os.path.join(
-            os.path.dirname(os.path.dirname(os.path.abspath(__file__))), filename
-        )
+        local = os.path.join(_DATA_DIR, filename)
         with open(local, "r", encoding="utf-8") as handle:
             return json.load(handle)
     except Exception as error:

@@ -5,7 +5,7 @@ import { alpacaRequest } from '../lib/alpaca';
 // The research workflow commits reports.json after every cycle. Read that
 // copy directly so a warm-but-stale backend process cannot hide a fresh run.
 const COMMITTED_REPORTS_URL =
-  'https://raw.githubusercontent.com/Saumya2600/Stock-Trading-Bot/main/reports.json';
+  'https://raw.githubusercontent.com/Saumya2600/Stock-Trading-Bot/main/data/reports.json';
 
 // Those snapshots only change when the bot commits (a couple of times a day),
 // while the dashboard polls every 5 s. Poll the snapshots on their own slow
@@ -68,9 +68,12 @@ export function AppProvider({ children }) {
   const [botOnline, setBotOnline] = useState(false);
   const [sidebarOpen, setSidebarOpen] = useState(window.innerWidth > 768);
 
-  const API_BASE_RAW = import.meta.env.VITE_API_BASE_URL || '';
+  const API_BASE_RAW = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
   const isServerless = API_BASE_RAW.includes("githubusercontent.com");
-  const API_BASE = API_BASE_RAW;
+  // Snapshots live in data/ in the repo, so a raw GitHub base needs that path.
+  const API_BASE = isServerless && !API_BASE_RAW.endsWith('/data')
+    ? `${API_BASE_RAW}/data`
+    : API_BASE_RAW;
 
   useEffect(() => {
     const handleResize = () => {

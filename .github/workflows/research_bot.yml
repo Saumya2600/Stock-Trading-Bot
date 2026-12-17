@@ -78,19 +78,15 @@ jobs:
           git config --global user.name "GitHub Action Bot"
           git config --global user.email "actions@github.com"
 
-          # Sync backend results
-          cp backend/reports.json ./reports.json || true
-          cp backend/reports.json frontend/public/reports.json || true
-          cp backend/app_state.json ./app_state.json || true
-          cp backend/app_state.json frontend/public/app_state.json || true
-          cp backend/longterm_picks.json ./longterm_picks.json || true
-          cp backend/longterm_picks.json frontend/public/longterm_picks.json || true
-          cp overnight_analysis.json frontend/public/overnight_analysis.json || true
-          cp canada.json frontend/public/canada.json || true
+          # Mirror the committed data snapshots into the dashboard's public dir
+          cp data/reports.json frontend/public/reports.json || true
+          cp data/app_state.json frontend/public/app_state.json || true
+          cp data/longterm_picks.json frontend/public/longterm_picks.json || true
+          cp data/overnight_analysis.json frontend/public/overnight_analysis.json || true
+          cp data/canada.json frontend/public/canada.json || true
 
-          git add backend/*.json
+          git add data/*.json
           git add frontend/public/*.json
-          git add *.json
 
           git commit -m "Automated Research Sync: $(date)" || echo "No changes to commit"
           git pull --rebase origin main

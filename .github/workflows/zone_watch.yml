@@ -90,10 +90,10 @@ jobs:
               except Exception:
                   return {}
 
-          new = read("zone_alerts.json")
+          new = read("data/zone_alerts.json")
           try:
               old = json.loads(subprocess.run(
-                  ["git", "show", "HEAD:zone_alerts.json"],
+                  ["git", "show", "HEAD:data/zone_alerts.json"],
                   capture_output=True, text=True,
               ).stdout or "{}")
           except Exception:
@@ -112,7 +112,7 @@ jobs:
           hourly = minute < 20
 
           if not (changed or hourly):
-              for path in ("zone_alerts.json", "frontend/public/zone_alerts.json"):
+              for path in ("data/zone_alerts.json", "frontend/public/zone_alerts.json"):
                   subprocess.run(["git", "checkout", "--", path], check=False)
               print("Zone list unchanged; skipping commit")
               raise SystemExit(3)
@@ -121,7 +121,7 @@ jobs:
           if [ "$status" = "3" ]; then
             exit 0
           fi
-          git add zone_alerts.json frontend/public/zone_alerts.json || true
+          git add data/zone_alerts.json frontend/public/zone_alerts.json || true
           if git diff --cached --quiet; then
             echo "No zone change to commit"
             exit 0

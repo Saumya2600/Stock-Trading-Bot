@@ -96,11 +96,14 @@ fmp_cache = {}
 trade_history = []
 reddit_cache = {}
 low_cache = {}
-REPORTS_FILE = "reports.json"
-FMP_CACHE_FILE = "fmp_cache.json"
-STATE_FILE = "app_state.json"
-REDDIT_CACHE_FILE = "reddit_cache.json"
-LOW_CACHE_FILE = "low_cache.json"
+_DATA_DIR = os.path.join(
+    os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"
+)
+REPORTS_FILE = os.path.join(_DATA_DIR, "reports.json")
+FMP_CACHE_FILE = os.path.join(_DATA_DIR, "fmp_cache.json")
+STATE_FILE = os.path.join(_DATA_DIR, "app_state.json")
+REDDIT_CACHE_FILE = os.path.join(_DATA_DIR, "reddit_cache.json")
+LOW_CACHE_FILE = os.path.join(_DATA_DIR, "low_cache.json")
 strategy_instance = None
 
 # --- Persistence Helpers ---

@@ -15,7 +15,7 @@ threshold. Every decision, including the ones it rejects, ends up on the dashboa
         └───────────────┬───────────────┘      └──────────────┬───────────────┘
                         │ writes + commits                    │ serves /reports, /app_state,
                         ▼                                     ▼ /longterm_picks, /overnight
-                 *.json in repo root  ────────────►  Vercel (React + Vite dashboard)
+                 data/*.json (committed) ─────────►  Vercel (React + Vite dashboard)
                  (static fallback data)                frontend/
 ```
 
@@ -28,7 +28,7 @@ threshold. Every decision, including the ones it rejects, ends up on the dashboa
 | `docs/` | Deployment guides (`DEPLOYMENT_GUIDE.md`, `DEPLOY_ORACLE_FREE.md`) |
 | `tools/` | Standalone diagnostic scripts, run by hand, never by the app |
 | `.github/workflows/` | The three scheduled jobs that drive the bot |
-| `*.json` (repo root) | **Committed runtime state** — see the data flow below |
+| `data/` | **Committed runtime state JSON** — written by the bot and CI; mirrored into `frontend/public/` |
 | `render.yaml` / `vercel.json` | Hosting configuration for each half |
 
 ## Trading guardrails
@@ -95,7 +95,7 @@ To confirm the email setup without waiting for a zone entry: Actions → **CAD Z
 Without them the watcher still runs: alerts appear in the workflow log, in
 `zone_alerts.json`, and on the dashboard. Never use the account password.
 
-The JSON files at the repo root are written by the backend and re-committed by CI. They are
+The JSON files in `data/` are written by the backend and re-committed by CI. They are
 the reason the dashboard has data to show when the Render service is asleep, so they are
 deliberately tracked — do not add them to `.gitignore`.
 
@@ -103,7 +103,7 @@ deliberately tracked — do not add them to `.gitignore`.
 
 1. A GitHub Actions job runs `backend/run_research.py` or `backend/run_trades.py`.
 2. The script writes `reports.json`, `app_state.json`, `longterm_picks.json`,
-   `overnight_analysis.json` and `canada.json` in the repo root (and mirrors them into
+   `overnight_analysis.json` and `canada.json` into `data/` (and mirrors them into
    `frontend/public/`).
 3. The job commits and pushes those files.
 4. The dashboard fetches live endpoints from Render when `VITE_API_BASE_URL` is set
@@ -194,7 +194,7 @@ Two switches decide who does the work, so neither job runs twice:
 | --- | --- | --- |
 | `TRADING_ENGINE` | `actions` | `render` moves order execution into this process |
 | `RESEARCH_SCHEDULER` | `on` | `off` disables the in-process 8:30/16:00 scheduler (Render sets `off`) |
-| `DATA_SOURCE_URL` | this repo's `raw.githubusercontent.com` root | where `/reports.json` and `/app_state.json` read committed state from |
+| `DATA_SOURCE_URL` | this repo's `raw.githubusercontent.com` root | base for committed state; the server reads `<url>/data/<file>` |
 
 ### Frontend
 

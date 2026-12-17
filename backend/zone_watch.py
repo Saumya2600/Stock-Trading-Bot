@@ -4,7 +4,7 @@ The nightly snapshot decides where each buy zone sits. This script asks for the
 current price during the Toronto session and answers one question per name:
 is it inside its zone right now?
 
-Output goes to ``zone_alerts.json`` (repo root and the dashboard's public dir)
+Output goes to ``data/zone_alerts.json`` and the dashboard's public dir
 so the page can show live quotes and the names currently in a zone. If a Gmail
 app password is configured, newly entered names are also emailed once per day.
 
@@ -30,8 +30,9 @@ import requests
 import yfinance as yf
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SNAPSHOT_PATH = os.path.join(BASE_DIR, "canada.json")
-STATE_PATH = os.path.join(BASE_DIR, "zone_alerts.json")
+DATA_DIR = os.path.join(BASE_DIR, "data")
+SNAPSHOT_PATH = os.path.join(DATA_DIR, "canada.json")
+STATE_PATH = os.path.join(DATA_DIR, "zone_alerts.json")
 PUBLIC_PATH = os.path.join(BASE_DIR, "frontend", "public", "zone_alerts.json")
 
 EASTERN = pytz.timezone("US/Eastern")

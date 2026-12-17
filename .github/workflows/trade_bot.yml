@@ -52,13 +52,11 @@ jobs:
           git config --global user.name "GitHub Action Bot"
           git config --global user.email "actions@github.com"
 
-          # Sync backend app_state to root and frontend public
-          cp backend/app_state.json ./app_state.json || true
-          cp backend/app_state.json frontend/public/app_state.json || true
+          # Mirror app_state into the dashboard's public dir
+          cp data/app_state.json frontend/public/app_state.json || true
 
-          git add backend/app_state.json
+          git add data/app_state.json
           git add frontend/public/app_state.json
-          git add app_state.json
 
           git commit -m "Automated Trade Sync: $(date)" || echo "No changes to commit"
           git pull --rebase origin main

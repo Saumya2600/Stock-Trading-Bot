@@ -20,6 +20,7 @@ from datetime import datetime, timezone
 import yfinance as yf
 
 BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+DATA_DIR = os.path.join(BASE_DIR, "data")
 PUBLIC_DIR = os.path.join(BASE_DIR, "frontend", "public")
 OUTPUT_NAME = "canada.json"
 
@@ -646,7 +647,7 @@ def build_snapshot():
 
 def write_snapshot(snapshot):
     payload = json.dumps(snapshot, indent=2)
-    for directory in (BASE_DIR, PUBLIC_DIR):
+    for directory in (DATA_DIR, PUBLIC_DIR):
         try:
             os.makedirs(directory, exist_ok=True)
             with open(os.path.join(directory, OUTPUT_NAME), "w", encoding="utf-8") as handle:

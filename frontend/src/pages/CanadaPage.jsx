@@ -2,7 +2,10 @@ import { useEffect, useState } from 'react';
 import { Globe2, Info, Layers, TrendingDown, TrendingUp } from 'lucide-react';
 import Reveal from '../components/motion/Reveal';
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || '';
+const API_BASE_RAW = (import.meta.env.VITE_API_BASE_URL || '').replace(/\/+$/, '');
+const API_BASE = API_BASE_RAW.includes('githubusercontent.com') && !API_BASE_RAW.endsWith('/data')
+  ? `${API_BASE_RAW}/data`
+  : API_BASE_RAW;
 
 function Change({ value }) {
   if (value == null) return <span className="cad-metric__value">—</span>;
