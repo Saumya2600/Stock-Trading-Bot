@@ -321,10 +321,10 @@
             "summary": "Upcoming earnings; no released results yet."
         }
     ],
-    "status": "complete",
+    "status": "error",
     "last_refresh": "2026-12-16T21:41:59.829544+00:00",
-    "last_attempt": "2026-12-16T21:41:48.537348+00:00",
-    "error": null,
+    "last_attempt": "2026-12-17T01:52:24.893465+00:00",
+    "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://finnhub.io/api/v1/calendar/earnings?from=2026-12-15&to=2026-12-23",
     "sources": {
         "finnhub": "earnings calendar and headlines",
         "sec": "official filing links",
