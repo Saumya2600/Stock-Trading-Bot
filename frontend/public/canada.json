@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T00:50:16.478986+00:00",
+  "generated_at": "2026-12-18T12:33:11.164412+00:00",
   "source": "Yahoo Finance via yfinance",
   "currency": "CAD",
   "note": "Research only. Alpaca paper accounts cannot trade TSX or TSXV listings.",
@@ -298,45 +298,45 @@
       "ticker": "IFC",
       "exchange": "TSX",
       "price": 279.08,
-      "change_1d": 0.42,
-      "change_1mo": 0.23,
-      "change_3mo": 8.85,
+      "change_1d": 0.96,
+      "change_1mo": 0.77,
+      "change_3mo": 9.42,
       "as_of": "2026-12-17",
       "tradable": false,
       "levels": {
-        "sma20": 278.94,
-        "sma50": 271.09,
-        "rsi14": 53.9,
-        "atr14": 4.84,
-        "support": 270.46,
-        "resistance": 287.7,
-        "zone_low": 276.52,
-        "zone_high": 280.39,
-        "stop": 269.25,
-        "target_one": 287.7,
-        "target_two": 298.44,
-        "reward_risk": 1.01,
-        "state": "in_zone",
-        "tone": "positive",
-        "detail": "Price is inside the pullback zone."
+        "sma20": 277.54,
+        "sma50": 269.69,
+        "rsi14": 57.5,
+        "atr14": 4.82,
+        "support": 269.03,
+        "resistance": 286.18,
+        "zone_low": 275.13,
+        "zone_high": 278.98,
+        "stop": 267.82,
+        "target_one": 286.18,
+        "target_two": 298.36,
+        "reward_risk": 0.99,
+        "state": "wait",
+        "tone": "warning",
+        "detail": "Above the zone but not stretched. A pullback toward the 20-day is the better entry."
       },
       "name": "Intact Financial Corporation",
       "long_term": {
         "verdict": "accumulate",
         "tone": "positive",
         "action": "Above both averages. Keep buying on your normal schedule.",
-        "sma50": 271.09,
-        "sma200": 266.65,
+        "sma50": 269.69,
+        "sma200": 265.24,
         "above_sma50": true,
         "above_sma200": true,
-        "drawdown_from_high_pct": -8.0,
+        "drawdown_from_high_pct": -7.5,
         "max_drawdown_1y_pct": -21.3,
         "volatility_pct": 21.9,
-        "return_1y_pct": 0.8,
+        "return_1y_pct": 1.4,
         "reasons": [
-          "4.7% above its 200-day average.",
-          "2.9% above its 50-day average.",
-          "8.0% off its one-year high.",
+          "5.2% above its 200-day average.",
+          "3.5% above its 50-day average.",
+          "7.5% off its one-year high.",
           "About 22% annualized volatility over the past year."
         ]
       }
@@ -1254,8 +1254,8 @@
           "About 15% annualized volatility over the past year."
         ]
       },
-      "nav": 42.92,
-      "premium_pct": 2.05,
+      "nav": 43.81,
+      "premium_pct": -0.02,
       "yield_pct": 1.63,
       "mer_pct": 0.2,
       "aum": 24359897088,
@@ -1338,8 +1338,8 @@
           "About 16% annualized volatility over the past year."
         ]
       },
-      "nav": 179.32,
-      "premium_pct": 2.97,
+      "nav": 184.72,
+      "premium_pct": -0.04,
       "yield_pct": 0.87,
       "mer_pct": 0.09,
       "aum": 36518113280,
@@ -1402,8 +1402,8 @@
           "About 24% annualized volatility over the past year."
         ]
       },
-      "nav": 45.18,
-      "premium_pct": 4.09,
+      "nav": 47.08,
+      "premium_pct": -0.11,
       "yield_pct": 0.33,
       "mer_pct": 0.21,
       "aum": 4244932352,
@@ -1466,8 +1466,8 @@
           "About 13% annualized volatility over the past year."
         ]
       },
-      "nav": 36.93,
-      "premium_pct": 1.65,
+      "nav": 37.51,
+      "premium_pct": 0.08,
       "yield_pct": 1.96,
       "mer_pct": 0.2,
       "aum": 5299568640,
@@ -1556,8 +1556,8 @@
           "About 11% annualized volatility over the past year."
         ]
       },
-      "nav": 34.79,
-      "premium_pct": 0.95,
+      "nav": 35.14,
+      "premium_pct": -0.06,
       "yield_pct": 2.27,
       "mer_pct": 0.19,
       "aum": 3587204352,
@@ -1646,8 +1646,8 @@
           "About 15% annualized volatility over the past year."
         ]
       },
-      "nav": 54.86,
-      "premium_pct": 0.89,
+      "nav": 55.33,
+      "premium_pct": 0.04,
       "yield_pct": 2.02,
       "mer_pct": 0.06,
       "aum": 35879579648,
@@ -1735,8 +1735,8 @@
           "About 17% annualized volatility over the past year."
         ]
       },
-      "nav": 55.07,
-      "premium_pct": 2.52,
+      "nav": 56.49,
+      "premium_pct": -0.05,
       "yield_pct": 1.24,
       "mer_pct": 0.22,
       "aum": null,
@@ -1824,8 +1824,8 @@
           "About 16% annualized volatility over the past year."
         ]
       },
-      "nav": 135.22,
-      "premium_pct": 2.68,
+      "nav": 139.12,
+      "premium_pct": -0.2,
       "yield_pct": 0.79,
       "mer_pct": 0.17,
       "aum": 20452939776,
@@ -1888,8 +1888,8 @@
           "About 16% annualized volatility over the past year."
         ]
       },
-      "nav": 110.76,
-      "premium_pct": 2.67,
+      "nav": 113.97,
+      "premium_pct": -0.22,
       "yield_pct": 0.79,
       "mer_pct": 0.09,
       "aum": null,
@@ -1977,8 +1977,8 @@
           "About 25% annualized volatility over the past year."
         ]
       },
-      "nav": 176.21,
-      "premium_pct": 4.44,
+      "nav": 184.06,
+      "premium_pct": -0.01,
       "yield_pct": 0.25,
       "mer_pct": 0.39,
       "aum": 2943993344,
@@ -2066,8 +2066,8 @@
           "About 9% annualized volatility over the past year."
         ]
       },
-      "nav": 38.81,
-      "premium_pct": 0.72,
+      "nav": 39.07,
+      "premium_pct": 0.05,
       "yield_pct": 3.41,
       "mer_pct": 0.22,
       "aum": 4462106624,
@@ -2155,8 +2155,8 @@
           "About 11% annualized volatility over the past year."
         ]
       },
-      "nav": 71.85,
-      "premium_pct": 0.78,
+      "nav": 72.38,
+      "premium_pct": 0.04,
       "yield_pct": 3.21,
       "mer_pct": 0.22,
       "aum": 9104669696,
@@ -2243,8 +2243,8 @@
           "About 11% annualized volatility over the past year."
         ]
       },
-      "nav": 21.46,
-      "premium_pct": 0.75,
+      "nav": 21.62,
+      "premium_pct": 0.0,
       "yield_pct": 6.16,
       "mer_pct": 0.65,
       "aum": 2501582080,
@@ -2332,8 +2332,8 @@
           "About 18% annualized volatility over the past year."
         ]
       },
-      "nav": 67.39,
-      "premium_pct": 0.68,
+      "nav": 67.81,
+      "premium_pct": 0.06,
       "yield_pct": 2.5,
       "mer_pct": 0.28,
       "aum": 7989752320,
@@ -2378,10 +2378,10 @@
       "symbol": "XIT.TO",
       "ticker": "XIT",
       "exchange": "TSX",
-      "price": 80.86,
-      "change_1d": 1.23,
-      "change_1mo": 6.37,
-      "change_3mo": 6.15,
+      "price": 80.87,
+      "change_1d": 1.24,
+      "change_1mo": 6.38,
+      "change_3mo": 6.16,
       "as_of": "2026-12-17",
       "tradable": false,
       "levels": {
@@ -2395,7 +2395,7 @@
         "zone_high": 76.93,
         "stop": 68.99,
         "target_one": 81.25,
-        "target_two": 88.78,
+        "target_two": 88.79,
         "reward_risk": 0.71,
         "state": "stretched",
         "tone": "negative",
@@ -2421,8 +2421,8 @@
           "About 34% annualized volatility over the past year."
         ]
       },
-      "nav": 79.94,
-      "premium_pct": 1.16,
+      "nav": 80.85,
+      "premium_pct": 0.02,
       "yield_pct": null,
       "mer_pct": 0.6,
       "aum": 693129984,
@@ -2510,8 +2510,8 @@
           "About 28% annualized volatility over the past year."
         ]
       },
-      "nav": 25.96,
-      "premium_pct": 1.54,
+      "nav": 26.34,
+      "premium_pct": 0.08,
       "yield_pct": 2.43,
       "mer_pct": 0.6,
       "aum": 2495481088,
@@ -2556,25 +2556,25 @@
       "symbol": "ZAG.TO",
       "ticker": "ZAG",
       "exchange": "TSX",
-      "price": 13.56,
-      "change_1d": -0.62,
-      "change_1mo": 1.06,
-      "change_3mo": 1.49,
+      "price": 13.57,
+      "change_1d": -0.59,
+      "change_1mo": 1.1,
+      "change_3mo": 1.52,
       "as_of": "2026-12-17",
       "tradable": false,
       "levels": {
         "sma20": 13.54,
         "sma50": 13.47,
-        "rsi14": 55.9,
+        "rsi14": 56.5,
         "atr14": 0.05,
         "support": 13.4,
         "resistance": 13.7,
-        "zone_low": 13.51,
-        "zone_high": 13.55,
+        "zone_low": 13.52,
+        "zone_high": 13.56,
         "stop": 13.39,
         "target_one": 13.7,
-        "target_two": 13.76,
-        "reward_risk": 1.21,
+        "target_two": 13.77,
+        "reward_risk": 1.07,
         "state": "wait",
         "tone": "warning",
         "detail": "Above the zone but not stretched. A pullback toward the 20-day is the better entry."
@@ -2588,19 +2588,19 @@
         "sma200": 13.45,
         "above_sma50": true,
         "above_sma200": true,
-        "drawdown_from_high_pct": -0.8,
+        "drawdown_from_high_pct": -0.7,
         "max_drawdown_1y_pct": -3.2,
         "volatility_pct": 4.9,
         "return_1y_pct": 1.8,
         "reasons": [
           "0.9% above its 200-day average.",
           "0.7% above its 50-day average.",
-          "0.8% off its one-year high.",
+          "0.7% off its one-year high.",
           "About 5% annualized volatility over the past year."
         ]
       },
-      "nav": 13.64,
-      "premium_pct": -0.55,
+      "nav": 13.56,
+      "premium_pct": 0.07,
       "yield_pct": 3.42,
       "mer_pct": 0.09,
       "aum": 12988387328,
@@ -2657,8 +2657,8 @@
           "About 0% annualized volatility over the past year."
         ]
       },
-      "nav": 50.05,
-      "premium_pct": -0.0,
+      "nav": 50.06,
+      "premium_pct": -0.02,
       "yield_pct": 2.02,
       "mer_pct": 0.11,
       "aum": 6242822144,
@@ -2669,7 +2669,7 @@
     }
   ],
   "picks": {
-    "headline": "Buy NA, IFC, ATD today \u2014 price sits inside the buy zone.",
+    "headline": "Buy NA, ATD, AEM today \u2014 price sits inside the buy zone.",
     "today": [
       {
         "ticker": "NA",
@@ -2683,17 +2683,6 @@
         "call": "Buy now"
       },
       {
-        "ticker": "IFC",
-        "kind": "equity",
-        "price": 279.08,
-        "change_1d": 0.42,
-        "score": 85,
-        "reason": "Buy IFC at $279.08 \u2014 inside its $276.52\u2013$280.39 buy zone. Stop $269.25, first target $287.70.",
-        "state": "in_zone",
-        "verdict": "accumulate",
-        "call": "Buy now"
-      },
-      {
         "ticker": "ATD",
         "kind": "equity",
         "price": 85.06,
@@ -2702,6 +2691,17 @@
         "reason": "Buy ATD at $85.06 \u2014 inside its $83.58\u2013$85.06 buy zone. Stop $79.57, first target $87.68.",
         "state": "in_zone",
         "verdict": "accumulate",
+        "call": "Buy now"
+      },
+      {
+        "ticker": "AEM",
+        "kind": "equity",
+        "price": 242.45,
+        "change_1d": 1.49,
+        "score": 70,
+        "reason": "Buy AEM at $242.45 \u2014 inside its $239.19\u2013$245.48 buy zone. Stop $207.78, first target $265.17.",
+        "state": "in_zone",
+        "verdict": "wait",
         "call": "Buy now"
       }
     ],
