@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-18T15:55:47.326584-05:00",
-  "session_open": true,
+  "checked_at": "2026-12-18T16:04:08.476404-05:00",
+  "session_open": false,
   "quotes": {
     "RY.TO": {
       "price": 258.16,
@@ -303,24 +303,12 @@
     "RY": "2026-12-10",
     "ZEB": "2026-12-10"
   },
-  "fresh": [
-    "BCE"
-  ],
-  "already_alerted": [
-    "AEM",
-    "NTR",
-    "XEG",
-    "XEI",
-    "XIC",
-    "ZAG"
-  ],
+  "note": "Session closed. Nothing was fetched; last quotes and alerts kept.",
   "email": {
-    "at": "2026-12-18T15:55:47.326584-05:00",
-    "tickers": [
-      "BCE"
-    ],
-    "status": "sent",
-    "channel": "resend",
+    "at": "2026-12-18T16:04:08.476404-05:00",
+    "tickers": [],
+    "status": "session closed",
+    "channel": null,
     "error": null
   }
 }
