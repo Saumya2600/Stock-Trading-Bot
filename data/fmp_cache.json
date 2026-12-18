@@ -1,69 +1,36 @@
 {
-    "AXP": {
+    "NVDA": {
         "data": {
-            "sector": "Financial Services",
-            "industry": "Credit Services",
-            "pe": 16.29,
-            "peg": 1.29,
-            "debt_to_equity": 1.68,
-            "description": "American Express Company, together with its subsidiaries, operates as an integrated payments company in the United States, Europe, the Middle East and Africa, the Asia Pacific, Australia, New Zealand,..."
+            "sector": "Technology",
+            "industry": "Semiconductors",
+            "pe": 14.8,
+            "peg": 0.14,
+            "debt_to_equity": 0.15,
+            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-17T12:32:53.854199"
+        "updated_at": "2026-12-18T00:49:28.374992"
     },
-    "CRWV": {
+    "ON": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Semiconductors",
+            "pe": 42.65,
+            "peg": 16.81,
+            "debt_to_equity": 0.62,
+            "description": "ON Semiconductor Corporation provides intelligent sensing and power solutions in Hong Kong, Singapore, the United Kingdom, the United States, and internationally. It operates through three segments: P..."
+        },
+        "updated_at": "2026-12-18T00:49:32.933021"
+    },
+    "OKTA": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 16.45,
-            "description": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietar..."
+            "pe": 94.99,
+            "peg": 1.11,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
         },
-        "updated_at": "2026-12-17T12:32:58.916590"
-    },
-    "CRWD": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 1959.42,
-            "peg": 0,
-            "debt_to_equity": 0.14,
-            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
-        },
-        "updated_at": "2026-12-17T12:33:03.397166"
-    },
-    "BAC": {
-        "data": {
-            "sector": "Financial Services",
-            "industry": "Banks - Diversified",
-            "pe": 10.56,
-            "peg": 2.28,
-            "debt_to_equity": 0,
-            "description": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large cor..."
-        },
-        "updated_at": "2026-12-17T12:33:07.866770"
-    },
-    "PATH": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 18.31,
-            "peg": 1.13,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
-        },
-        "updated_at": "2026-12-17T12:33:12.230795"
-    },
-    "AM": {
-        "data": {
-            "sector": "Energy",
-            "industry": "Oil & Gas Midstream",
-            "pe": 14.42,
-            "peg": 0.92,
-            "debt_to_equity": 1.45,
-            "description": "Antero Midstream Corporation owns, operates, and develops midstream energy assets in the Appalachian Basin. It operates in two segments, Gathering and Processing, and Water Handling. The gathering and..."
-        },
-        "updated_at": "2026-12-17T12:33:16.730921"
+        "updated_at": "2026-12-18T00:49:37.168288"
     },
     "GTLB": {
         "data": {
@@ -74,17 +41,50 @@
             "debt_to_equity": 0,
             "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
         },
-        "updated_at": "2026-12-17T12:33:21.076473"
+        "updated_at": "2026-12-18T00:49:41.383439"
     },
-    "JBL": {
+    "CRWD": {
         "data": {
             "sector": "Technology",
-            "industry": "Electronic Components",
-            "pe": 23.39,
-            "peg": 1.47,
-            "debt_to_equity": 2.68,
-            "description": "Jabil Inc. provides engineering, manufacturing, and supply chain solutions worldwide. It operates in three segments: Regulated Industries, Intelligent Infrastructure, and Connected Living and Digital ..."
+            "industry": "Software - Infrastructure",
+            "pe": 2009.17,
+            "peg": 0,
+            "debt_to_equity": 0.14,
+            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
         },
-        "updated_at": "2026-12-17T12:33:30.818016"
+        "updated_at": "2026-12-18T00:49:45.659945"
+    },
+    "HOOD": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Capital Markets",
+            "pe": 33.38,
+            "peg": 0.34,
+            "debt_to_equity": 2.24,
+            "description": "Robinhood Markets, Inc. operates financial services platform in the United States. The company's platform allows users to invest in stocks, exchange-traded funds (ETFs), and American depository receip..."
+        },
+        "updated_at": "2026-12-18T00:49:49.954482"
+    },
+    "CRM": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Application",
+            "pe": 14.19,
+            "peg": 0.32,
+            "debt_to_equity": 1.03,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
+        },
+        "updated_at": "2026-12-18T00:49:54.210347"
+    },
+    "WOLF": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Semiconductors",
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 2.22,
+            "description": "Wolfspeed, Inc., a semiconductor company, focuses on silicon carbide materials and devices for power applications in Europe, Hong Kong, Singapore, China, rest of Asia Pacific, Japan, the United States..."
+        },
+        "updated_at": "2026-12-18T00:50:03.733367"
     }
 }
