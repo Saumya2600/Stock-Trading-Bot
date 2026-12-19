@@ -1,6 +1,7 @@
 """
 buy_now.py — Standalone direct Alpaca buyer. No Lumibot.
 Reads reports.json, buys stocks with ai_grade >= 70 using Alpaca paper REST API.
+Obeys the same market regime brake as strategy.py: no new buys in a bear market.
 """
 import json, os, sys, requests
 from datetime import datetime
@@ -137,12 +138,34 @@ def main():
         print(f"ERROR: No stocks with grade >= {MIN_GRADE}. Exiting.")
         sys.exit(0)
 
+    # Market regime brake: same limits as strategy.py
+    import market_regime
+    regime_info = market_regime.fetch_market_regime()
+    regime = regime_info.get("regime", "unknown")
+    limits = market_regime.limits_for(regime)
+    max_new_buys = limits["max_new_buys"]
+    risk_per_trade = limits["risk_per_trade"]
+    print(
+        f"\n[REGIME] {regime.upper()} | SPY={regime_info.get('price')} "
+        f"sma50={regime_info.get('sma_fast')} sma200={regime_info.get('sma_slow')} "
+        f"drawdown={regime_info.get('drawdown_pct')}% | max_new_buys={max_new_buys} | "
+        f"{regime_info.get('reason')}"
+    )
+    if max_new_buys <= 0:
+        print("BEAR MARKET: new buys paused by the regime brake. Exiting.")
+        sys.exit(0)
+
     # Buy loop
     remaining_cash = cash
     bought = []
     skipped = []
+    new_buys = 0
 
     for symbol, grade, report in candidates:
+        if new_buys >= max_new_buys:
+            print(f"SKIP {symbol}: buy quota reached ({new_buys}/{max_new_buys}, regime={regime})")
+            skipped.append((symbol, "regime_buy_quota"))
+            continue
         if symbol in positions:
             print(f"SKIP {symbol}: already holding position")
             skipped.append((symbol, "already_held"))
@@ -161,7 +184,7 @@ def main():
             skipped.append((symbol, f"pumped_{pump_pct:.1f}%"))
             continue
 
-        max_spend = min(remaining_cash * RISK_PER_TRADE, remaining_cash * 0.95)
+        max_spend = min(remaining_cash * (risk_per_trade or RISK_PER_TRADE), remaining_cash * 0.95)
         qty = int(max_spend / current_price)
         if qty == 0 and remaining_cash >= current_price:
             qty = 1  # buy at least 1 share if affordable
@@ -180,6 +203,7 @@ def main():
             print(f"   Order submitted — ID: {order_id}")
             bought.append((symbol, qty, current_price, grade))
             remaining_cash -= cost
+            new_buys += 1
         else:
             err = resp.get("message", str(resp))
             print(f"   Order FAILED ({status}): {err}")

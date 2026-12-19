@@ -4,9 +4,10 @@ import re
 from lumibot.strategies.strategy import Strategy
 from utils import safe_print, is_market_open, seconds_until_market_open
 import state
+import market_regime
+from market_regime import MAX_OPEN_POSITIONS
 
 MAX_LONGTERM_PICK_AGE_DAYS = 14
-MAX_OPEN_POSITIONS = 5
 # Matches the research liquidity gate: a name under five dollars is a shell, and
 # a report written before the gate existed can still be sitting on disk.
 MIN_TRADE_PRICE = 5.0
@@ -184,7 +185,6 @@ class DeepResearchBot(Strategy):
         except Exception as _e:
             available_cash = max(0.0, self.get_cash())
             self.log_message(f"[CASH FALLBACK] get_cash()=${available_cash:.2f} (direct query failed: {_e})")
-        risk_per_trade = 0.05  # 5% of portfolio per trade
         traded_this_cycle = 0
 
         # --- Deduplicate ticker aliases (GOOG vs GOOGL = same underlying, keep only GOOGL)
@@ -193,6 +193,24 @@ class DeepResearchBot(Strategy):
         all_positions = self.get_positions()
         open_positions = [p for p in all_positions if float(getattr(p, "quantity", 0) or 0) > 0]
         self.log_message(f"[PORTFOLIO] value=${current_value:.2f} | cash=${available_cash:.2f} | positions={len(open_positions)}")
+
+        # --- Market regime brake -----------------------------------------
+        # SPY trend decides how many new positions the bot may open and how
+        # much risk it may take per trade. Bear market = no new buys. If the
+        # SPY lookup fails, cautious limits apply instead of none.
+        regime_info = market_regime.fetch_market_regime()
+        regime = regime_info.get("regime", "unknown")
+        limits = market_regime.limits_for(regime)
+        position_cap = limits["max_positions"]
+        risk_per_trade = limits["risk_per_trade"]
+        max_new_buys = limits["max_new_buys"]
+        new_buys = 0
+        self.log_message(
+            f"[REGIME] {regime.upper()} | SPY={regime_info.get('price')} "
+            f"sma50={regime_info.get('sma_fast')} sma200={regime_info.get('sma_slow')} "
+            f"drawdown={regime_info.get('drawdown_pct')}% | cap={position_cap} "
+            f"risk={risk_per_trade:.3f} new_buys/cycle={max_new_buys} | {regime_info.get('reason')}"
+        )
 
         for symbol, report in list(candidates.items()):
             if symbol.startswith("_"):
@@ -253,13 +271,34 @@ class DeepResearchBot(Strategy):
                         existing_pos = None
 
                 self.log_message(f"[DEBUG] {symbol}: cash=${cash:.2f}, qty_calc={quantity}, existing_pos={existing_pos is not None}, current_px={current_px:.2f}")
+                # Existing holdings are always checked for exits first, so the
+                # regime brake can never trap a position past its stop.
+                if existing_pos:
+                    current_price = self.get_last_price(symbol)
+                    if ai_grade <= 40 or (fast_sma > 0 and slow_sma > 0 and fast_sma < slow_sma) or (current_price <= stop_loss):
+                        pending_match = False
+                        for o in self.get_orders():
+                            if o.asset.symbol == symbol and o.side == "sell":
+                                pending_match = True
+                                break
+
+                        if not pending_match:
+                            self.log_message(f"🔴 SELL ORDER: {symbol} — Exit (Grade {ai_grade})")
+                            self.sell_all(symbol)
+                            traded_this_cycle += 1
+                    continue
+
+                # New buys: regime brake -> per-cycle quota -> position cap -> grade.
+                if max_new_buys <= 0:
+                    self.log_message(f"[SKIP] {symbol}: REGIME_BRAKE {regime.upper()} — new buys paused")
+                    continue
+                if new_buys >= max_new_buys:
+                    self.log_message(f"[SKIP] {symbol}: BUY_QUOTA {new_buys}/{max_new_buys} new buys this cycle (regime={regime})")
+                    continue
+                if len(open_positions) >= position_cap:
+                    self.log_message(f"[SKIP] {symbol}: POSITION_CAP {len(open_positions)}/{position_cap} open (regime={regime})")
+                    continue
                 if ai_grade >= 55:  # Aggressive: Buy anything with positive AI conviction
-                    if existing_pos:
-                        self.log_message(f"[SKIP] {symbol}: EXISTING_POS already held")
-                        continue
-                    if len(open_positions) >= MAX_OPEN_POSITIONS:
-                        self.log_message(f"[SKIP] {symbol}: POSITION_CAP {len(open_positions)}/{MAX_OPEN_POSITIONS} open")
-                        continue
                     if quantity <= 0:
                         self.log_message(f"[SKIP] {symbol}: QUANTITY_ZERO qty={quantity} (risk=${max_risk:.2f})")
                         continue
@@ -298,25 +337,14 @@ class DeepResearchBot(Strategy):
                         self.log_message(f"[SKIP] {symbol}: PENDING_ORDER already submitted")
                         continue
                     
-                    self.log_message(f"🟢 BUY ORDER: {symbol} x{quantity} @ ~${current_price:.2f} (Grade {ai_grade})")
+                    self.log_message(f"🟢 BUY ORDER: {symbol} x{quantity} @ ~${current_price:.2f} (Grade {ai_grade}, regime {regime})")
                     order = self.create_order(symbol, quantity, "buy")
                     self.submit_order(order)
                     traded_this_cycle += 1
+                    new_buys += 1
                     open_positions.append(order)
-
-                elif existing_pos:
-                    current_price = self.get_last_price(symbol)
-                    if ai_grade <= 40 or (fast_sma > 0 and slow_sma > 0 and fast_sma < slow_sma) or (current_price <= stop_loss):
-                        pending_match = False
-                        for o in self.get_orders():
-                            if o.asset.symbol == symbol and o.side == "sell":
-                                pending_match = True
-                                break
-                                
-                        if not pending_match:
-                            self.log_message(f"🔴 SELL ORDER: {symbol} — Exit (Grade {ai_grade})")
-                            self.sell_all(symbol)
-                            traded_this_cycle += 1
+                else:
+                    self.log_message(f"[HOLD] {symbol}: grade={ai_grade} below 55 and no position")
 
             except Exception as e:
                 self.log_message(f"[TRADE ERROR] {symbol}: {e}")

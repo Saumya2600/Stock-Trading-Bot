@@ -44,6 +44,14 @@ The runtime is deliberately conservative about *when* and *how much* it buys:
   `us_market_early_closes` handles the 13:00 early closes. Weekends alone are not enough.
 - **Position cap.** `MAX_OPEN_POSITIONS = 5` in `strategy.py`; beyond that, new signals are
   logged and skipped rather than liquidating the account.
+- **Market regime brake.** `backend/market_regime.py` reads SPY's 50/200-day trend from
+  Alpaca's free data API before any buy. **Bull** (SPY above its 200-day average and the
+  50-day above the 200-day): up to 5 positions, 5% risk per trade, up to 5 new buys per
+  cycle. **Caution** (SPY below its 200-day average, or 50-day below 200-day, or 10% or
+  more off its one-year high): at most 3 positions, 2.5% risk, 1 new buy per cycle.
+  **Bear** (SPY below its 200-day average and 50-day below 200-day): no new buys at all;
+  exits and stops still run. If the SPY lookup fails, the caution limits apply instead of
+  none. `backend/buy_now.py` uses the same brake.
 - **Exit coverage.** Research rewrites the report set every cycle, so every held position is
   swept for its stop even if it is no longer in today's reports. A stop from the report is
   used when present; otherwise 7% under the fill price.

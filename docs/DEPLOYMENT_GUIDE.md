@@ -289,6 +289,8 @@ Research workflow now refreshes long-term picks before committing JSON files. If
 - `QUANTITY_ZERO` / `CASH_INSUFFICIENT` — buying power cannot support one share.
 - `EXISTING_POS` / `PENDING_ORDER` — safety guard blocked duplicate exposure.
 - `PUMP_GUARD` — price moved too far above research price for lower-grade research signals.
+- `REGIME_BRAKE` — SPY is in a bear trend; new buys are paused. Exits and stops still run.
+- `BUY_QUOTA` / `POSITION_CAP` — the `[REGIME]` log line shows the active limits (bull, caution or bear).
 
 Keep Alpaca in paper mode while validating fills. Confirm order IDs and filled quantities in `/trade_history`; an order submission alone does not guarantee a fill.
 
