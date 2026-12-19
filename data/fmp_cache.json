@@ -1,90 +1,90 @@
 {
-    "GTLB": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
-        },
-        "updated_at": "2026-12-18T18:05:20.395924"
-    },
-    "OKTA": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 99.41,
-            "peg": 1.13,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
-        },
-        "updated_at": "2026-12-18T18:05:25.026313"
-    },
-    "JPM": {
-        "data": {
-            "sector": "Financial Services",
-            "industry": "Banks - Diversified",
-            "pe": 12.83,
-            "peg": 1.47,
-            "debt_to_equity": 0,
-            "description": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. ..."
-        },
-        "updated_at": "2026-12-18T18:05:29.435457"
-    },
-    "NKE": {
+    "AMZN": {
         "data": {
             "sector": "Consumer Cyclical",
-            "industry": "Footwear & Accessories",
-            "pe": 15.63,
-            "peg": 6.13,
-            "debt_to_equity": 0.73,
-            "description": "NIKE, Inc., together with its subsidiaries, designs, develops, markets, and sells athletic footwear, apparel, equipment, accessories, and services for men, women, and kids in North America, Europe, th..."
+            "industry": "Internet Retail",
+            "pe": 21.37,
+            "peg": 0.57,
+            "debt_to_equity": 0.5,
+            "description": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates t..."
         },
-        "updated_at": "2026-12-18T18:05:33.814454"
-    },
-    "CRM": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Application",
-            "pe": 13.97,
-            "peg": 0.32,
-            "debt_to_equity": 1.03,
-            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
-        },
-        "updated_at": "2026-12-18T18:05:38.164874"
+        "updated_at": "2026-12-19T00:42:54.259171"
     },
     "NVDA": {
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 14.92,
+            "pe": 15.17,
             "peg": 0.15,
             "debt_to_equity": 0.15,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-18T18:05:42.502503"
+        "updated_at": "2026-12-19T00:42:59.163324"
     },
-    "SPY": {
+    "MA": {
         "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 22.02,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substan..."
+            "sector": "Financial Services",
+            "industry": "Credit Services",
+            "pe": 34.26,
+            "peg": 1.81,
+            "debt_to_equity": 3.55,
+            "description": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and..."
         },
-        "updated_at": "2026-12-18T18:05:46.861112"
+        "updated_at": "2026-12-19T00:43:03.689719"
     },
-    "PATH": {
+    "V": {
+        "data": {
+            "sector": "Financial Services",
+            "industry": "Credit Services",
+            "pe": 34.76,
+            "peg": 2.03,
+            "debt_to_equity": 0.64,
+            "description": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement..."
+        },
+        "updated_at": "2026-12-19T00:43:08.172695"
+    },
+    "PLTR": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 18.4,
-            "peg": 1.1,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
+            "pe": 134.38,
+            "peg": 1.32,
+            "debt_to_equity": 0.02,
+            "description": "Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, an..."
         },
-        "updated_at": "2026-12-18T18:05:51.186761"
+        "updated_at": "2026-12-19T00:43:17.770139"
+    },
+    "NBIS": {
+        "data": {
+            "sector": "Communication Services",
+            "industry": "Internet Content & Information",
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 1.31,
+            "description": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius..."
+        },
+        "updated_at": "2026-12-19T00:43:22.142393"
+    },
+    "VTI": {
+        "data": {
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 21.63,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "The fund manager employs an indexing investment approach designed to track the performance of the CRSP U.S. Total Market Index (the \u201cTarget Index\u201d), which represents 100% of the investable U.S. stock ..."
+        },
+        "updated_at": "2026-12-19T00:43:26.546293"
+    },
+    "AAPL": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Consumer Electronics",
+            "pe": 37.61,
+            "peg": 3.71,
+            "debt_to_equity": 0.84,
+            "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers;..."
+        },
+        "updated_at": "2026-12-19T00:43:30.883612"
     }
 }
