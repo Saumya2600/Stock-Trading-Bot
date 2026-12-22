@@ -1,90 +1,90 @@
 {
-    "GTLB": {
+    "ASTS": {
         "data": {
             "sector": "Technology",
-            "industry": "Software - Infrastructure",
+            "industry": "Communication Equipment",
             "pe": 0,
             "peg": 0,
-            "debt_to_equity": 0,
-            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
+            "debt_to_equity": 1.9,
+            "description": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States. The company provides a cellular broadband network in space to..."
         },
-        "updated_at": "2026-12-22T12:32:22.526465"
+        "updated_at": "2026-12-22T19:55:06.851618"
     },
-    "TSLA": {
-        "data": {
-            "sector": "Consumer Cyclical",
-            "industry": "Auto Manufacturers",
-            "pe": 435.04,
-            "peg": 37.07,
-            "debt_to_equity": 0.18,
-            "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in tw..."
-        },
-        "updated_at": "2026-12-22T12:32:27.041400"
-    },
-    "OKTA": {
+    "CRM": {
         "data": {
             "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 100.1,
-            "peg": 1.13,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+            "industry": "Software - Application",
+            "pe": 13.77,
+            "peg": 0.31,
+            "debt_to_equity": 1.03,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-22T12:32:31.251638"
-    },
-    "NVDA": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Semiconductors",
-            "pe": 15.19,
-            "peg": 0.15,
-            "debt_to_equity": 0.15,
-            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
-        },
-        "updated_at": "2026-12-22T12:32:35.464486"
-    },
-    "CRWD": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 2134.33,
-            "peg": 0,
-            "debt_to_equity": 0.14,
-            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
-        },
-        "updated_at": "2026-12-22T12:32:39.731253"
-    },
-    "MU": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Semiconductors",
-            "pe": 7.22,
-            "peg": 0.1,
-            "debt_to_equity": 0.03,
-            "description": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internation..."
-        },
-        "updated_at": "2026-12-22T12:32:43.943414"
-    },
-    "VT": {
-        "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 14.8,
-            "peg": 0,
-            "debt_to_equity": 0,
-            "description": "The fund employs an indexing investment approach designed to track the performance of the FTSE Global All Cap Index. It invests by sampling the target index, meaning that it holds a range of securitie..."
-        },
-        "updated_at": "2026-12-22T12:32:48.156748"
+        "updated_at": "2026-12-22T19:55:11.935822"
     },
     "PATH": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 18.59,
-            "peg": 1.1,
+            "pe": 18.18,
+            "peg": 1.12,
             "debt_to_equity": 0.04,
             "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
         },
-        "updated_at": "2026-12-22T12:32:52.361148"
+        "updated_at": "2026-12-22T19:55:16.275794"
+    },
+    "NVDA": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Semiconductors",
+            "pe": 14.52,
+            "peg": 0.16,
+            "debt_to_equity": 0.15,
+            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
+        },
+        "updated_at": "2026-12-22T19:55:20.627984"
+    },
+    "CRWD": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 2109.54,
+            "peg": 0,
+            "debt_to_equity": 0.14,
+            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
+        },
+        "updated_at": "2026-12-22T19:55:25.079321"
+    },
+    "SNDK": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Computer Hardware",
+            "pe": 5.48,
+            "peg": 0,
+            "debt_to_equity": 0.01,
+            "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The co..."
+        },
+        "updated_at": "2026-12-22T19:55:29.475442"
+    },
+    "PR": {
+        "data": {
+            "sector": "Energy",
+            "industry": "Oil & Gas E&P",
+            "pe": 10.4,
+            "peg": 0.35,
+            "debt_to_equity": 0.26,
+            "description": "Permian Resources Corporation, an independent oil and natural gas company, focuses on the development of crude oil and associated liquids-rich natural gas reserves in the United States. The company's ..."
+        },
+        "updated_at": "2026-12-22T19:55:33.987521"
+    },
+    "OKTA": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 100.57,
+            "peg": 1.19,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+        },
+        "updated_at": "2026-12-22T19:55:43.704559"
     }
 }
