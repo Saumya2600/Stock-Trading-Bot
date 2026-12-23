@@ -1,90 +1,90 @@
 {
-    "ASTS": {
+    "IBKR": {
         "data": {
-            "sector": "Technology",
-            "industry": "Communication Equipment",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 1.9,
-            "description": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States. The company provides a cellular broadband network in space to..."
+            "sector": "Financial Services",
+            "industry": "Capital Markets",
+            "pe": 30.83,
+            "peg": 1.26,
+            "debt_to_equity": 1.54,
+            "description": "Interactive Brokers Group, Inc. operates as an automated electronic broker in the United States and internationally. The company engages in the execution, clearance, and settlement of trades in stocks..."
         },
-        "updated_at": "2026-12-22T19:55:06.851618"
+        "updated_at": "2026-12-23T01:30:43.927177"
     },
-    "CRM": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Application",
-            "pe": 13.77,
-            "peg": 0.31,
-            "debt_to_equity": 1.03,
-            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
-        },
-        "updated_at": "2026-12-22T19:55:11.935822"
-    },
-    "PATH": {
+    "GTLB": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 18.18,
-            "peg": 1.12,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
         },
-        "updated_at": "2026-12-22T19:55:16.275794"
+        "updated_at": "2026-12-23T01:30:48.054514"
     },
-    "NVDA": {
+    "INTC": {
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 14.52,
-            "peg": 0.16,
-            "debt_to_equity": 0.15,
-            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 0.38,
+            "description": "Intel Corporation designs, develops, manufactures, markets, sells, and services computing and related end products and services in the United States, Ireland, Israel, and internationally. It operates ..."
         },
-        "updated_at": "2026-12-22T19:55:20.627984"
+        "updated_at": "2026-12-23T01:30:57.158596"
+    },
+    "SOXX": {
+        "data": {
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 24.3,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "The fund generally will invest at least 80% of its assets in the component securities of its index and in investments that have economic characteristics that are substantially identical to the compone..."
+        },
+        "updated_at": "2026-12-23T01:31:01.073596"
+    },
+    "META": {
+        "data": {
+            "sector": "Communication Services",
+            "industry": "Internet Content & Information",
+            "pe": 24.98,
+            "peg": 1.54,
+            "debt_to_equity": 0.42,
+            "description": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, a..."
+        },
+        "updated_at": "2026-12-23T01:31:04.986409"
     },
     "CRWD": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 2109.54,
+            "pe": 2112.17,
             "peg": 0,
             "debt_to_equity": 0.14,
             "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
         },
-        "updated_at": "2026-12-22T19:55:25.079321"
+        "updated_at": "2026-12-23T01:31:08.928543"
     },
-    "SNDK": {
+    "NVDA": {
         "data": {
             "sector": "Technology",
-            "industry": "Computer Hardware",
-            "pe": 5.48,
-            "peg": 0,
-            "debt_to_equity": 0.01,
-            "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The co..."
+            "industry": "Semiconductors",
+            "pe": 14.49,
+            "peg": 0.16,
+            "debt_to_equity": 0.15,
+            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-22T19:55:29.475442"
+        "updated_at": "2026-12-23T01:31:12.866795"
     },
-    "PR": {
-        "data": {
-            "sector": "Energy",
-            "industry": "Oil & Gas E&P",
-            "pe": 10.4,
-            "peg": 0.35,
-            "debt_to_equity": 0.26,
-            "description": "Permian Resources Corporation, an independent oil and natural gas company, focuses on the development of crude oil and associated liquids-rich natural gas reserves in the United States. The company's ..."
-        },
-        "updated_at": "2026-12-22T19:55:33.987521"
-    },
-    "OKTA": {
+    "CRM": {
         "data": {
             "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 100.57,
-            "peg": 1.19,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
+            "industry": "Software - Application",
+            "pe": 13.79,
+            "peg": 0.31,
+            "debt_to_equity": 1.03,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-22T19:55:43.704559"
+        "updated_at": "2026-12-23T01:31:15.706156"
     }
 }
