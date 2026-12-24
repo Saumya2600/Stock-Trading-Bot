@@ -119,6 +119,29 @@ deliberately tracked — do not add them to `.gitignore`.
    to the committed static JSON when it is not, so a cold backend never leaves the page
    empty.
 
+## Ask the bot (`POST /ask`)
+
+`POST /ask` runs the read-only explainer (`tools/bot_explainer.py`) and returns
+`{"question": "...", "answer": "..."}`. It reads saved bot data, the paper account
+(GET only) and live market facts from the market-brief-agent MCP server.
+
+```bash
+curl -X POST https://YOUR-BOT-SERVICE.onrender.com/ask \
+  -H "Content-Type: application/json" \
+  -d '{"question": "Why did the bot not buy today?"}'
+```
+
+Settings on Render (also in `render.yaml`):
+
+| Variable | Meaning |
+| --- | --- |
+| `RESEARCH_MCP_URL` | `https://market-brief-agent.onrender.com/mcp` uses the public read-only MCP server. Empty starts the local `market-brief-agent` subprocess instead |
+| `EXPLAINER_REMOTE_DATA=on` | Read the committed `data/*.json` from GitHub first (60 s cache), so answers use fresh bot data without a redeploy |
+| `ASK_TOKEN` | Optional. When set, the request must send an `X-Ask-Token` header with the same value. Without it the route is open and uses your Gemini quota |
+
+`RESEARCH_MCP_URL` also works with `tools/mcp_research.py` and `tools/bot_explainer.py`
+from your PC. Leave it empty to use the local stdio server.
+
 ## Scheduled jobs
 
 | Workflow | Schedule (UTC) | Purpose |

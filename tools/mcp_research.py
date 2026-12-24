@@ -2,11 +2,15 @@
 
 MCP (Model Context Protocol) is a free, open protocol that lets one program
 use the tools of another program. The stock research agent lives in the
-market-brief-agent repo and offers its read-only tools over MCP through
-mcp_server.py (stdio transport).
+market-brief-agent repo and offers its read-only tools over MCP.
+
+Two transports:
+- local stdio (default): start market-brief-agent/mcp_server.py as a subprocess.
+- remote HTTP: set RESEARCH_MCP_URL=https://market-brief-agent.onrender.com/mcp
+  to use the public read-only server. No local market-brief-agent folder needed.
 
 This file is the client:
-1. It starts market-brief-agent/mcp_server.py as a subprocess.
+1. It opens an MCP session (local subprocess or the public HTTPS URL).
 2. It reads the tool list and the research prompt over MCP.
 3. For a question, it gives the tools to Gemini, runs the tool calls over MCP,
    and prints the answer.
@@ -22,16 +26,20 @@ Run from the trading bot repo root:
     .venv\\Scripts\\python.exe tools\\mcp_research.py model=gemini-3.5-flash-lite "Research AMD"
 
 Settings:
-    RESEARCH_MCP_DIR     folder of market-brief-agent (default: next to this repo)
-    RESEARCH_MCP_PYTHON  python that runs mcp_server.py (default: market-brief-agent/.venv)
+    RESEARCH_MCP_URL      public MCP URL; empty means local stdio
+    RESEARCH_MCP_TIMEOUT  read timeout in seconds for HTTP mode (default 90)
+    RESEARCH_MCP_DIR      folder of market-brief-agent (default: next to this repo)
+    RESEARCH_MCP_PYTHON   python that runs mcp_server.py (default: market-brief-agent/.venv)
 """
 
 import asyncio
+import contextlib
 import json
 import os
 import sys
 from pathlib import Path
 
+import httpx
 from google import genai
 from google.genai import types
 from mcp import ClientSession, StdioServerParameters
@@ -65,6 +73,9 @@ Examples:
   mcp_research.py call rank_sector sector=defense limit=3
   mcp_research.py "Research AMD"
   mcp_research.py `"Rank the top 3 defense stocks.`"
+
+Remote mode (public Render server):
+  RESEARCH_MCP_URL=https://market-brief-agent.onrender.com/mcp mcp_research.py list
 """
 
 
@@ -94,9 +105,41 @@ def server_params():
     if not server.exists():
         raise SystemExit(
             f"mcp_server.py not found in {folder}. "
-            "Set RESEARCH_MCP_DIR to the market-brief-agent folder."
+            "Set RESEARCH_MCP_DIR to the market-brief-agent folder, or set RESEARCH_MCP_URL."
         )
     return StdioServerParameters(command=python_for(folder), args=[str(server)], cwd=str(folder))
+
+
+def mcp_url():
+    """Public MCP URL for HTTP mode, or None for local stdio."""
+    return (os.getenv("RESEARCH_MCP_URL") or "").strip() or None
+
+
+@contextlib.asynccontextmanager
+async def open_session():
+    """Open and initialize an MCP session: public HTTPS URL if set, else local stdio."""
+    url = mcp_url()
+    if url:
+        if not url.startswith(("http://", "https://")):
+            raise SystemExit(f"RESEARCH_MCP_URL must start with http:// or https://: {url!r}")
+        from mcp.client.streamable_http import streamable_http_client
+
+        read_timeout = float(os.getenv("RESEARCH_MCP_TIMEOUT", "90"))
+        http_client = httpx.AsyncClient(
+            timeout=httpx.Timeout(read_timeout, connect=15.0),
+            follow_redirects=True,
+        )
+        async with http_client:
+            async with streamable_http_client(url, http_client=http_client) as (read, write, _):
+                async with ClientSession(read, write) as session:
+                    await session.initialize()
+                    yield session
+        return
+
+    async with stdio_client(server_params()) as (read, write):
+        async with ClientSession(read, write) as session:
+            await session.initialize()
+            yield session
 
 
 def tool_data(result):
@@ -117,18 +160,17 @@ def tool_data(result):
     return {}
 
 
-async def cmd_list(params):
-    async with stdio_client(params) as (read, write):
-        async with ClientSession(read, write) as session:
-            await session.initialize()
-            tools = (await session.list_tools()).tools
-            print(f"MCP server: market-brief-agent | {len(tools)} tools\n")
-            for tool in tools:
-                description = (tool.description or "").strip().splitlines()[0] if tool.description else ""
-                properties = (tool.inputSchema or {}).get("properties") or {}
-                arguments = ", ".join(properties) or "no arguments"
-                print(f"- {tool.name}({arguments})")
-                print(f"  {description}")
+async def cmd_list():
+    async with open_session() as session:
+        tools = (await session.list_tools()).tools
+        where = mcp_url() or "local stdio"
+        print(f"MCP server: market-brief-agent ({where}) | {len(tools)} tools\n")
+        for tool in tools:
+            description = (tool.description or "").strip().splitlines()[0] if tool.description else ""
+            properties = (tool.inputSchema or {}).get("properties") or {}
+            arguments = ", ".join(properties) or "no arguments"
+            print(f"- {tool.name}({arguments})")
+            print(f"  {description}")
     return 0
 
 
@@ -156,13 +198,11 @@ def parse_arguments(words):
     return arguments
 
 
-async def cmd_call(params, name, words):
+async def cmd_call(name, words):
     arguments = parse_arguments(words)
-    async with stdio_client(params) as (read, write):
-        async with ClientSession(read, write) as session:
-            await session.initialize()
-            result = await session.call_tool(name, arguments)
-            print(json.dumps(tool_data(result), indent=2, default=str))
+    async with open_session() as session:
+        result = await session.call_tool(name, arguments)
+        print(json.dumps(tool_data(result), indent=2, default=str))
     return 0
 
 
@@ -228,72 +268,69 @@ async def generate(client, models, contents, config):
     raise last_error
 
 
-async def cmd_ask(params, question, models):
+async def cmd_ask(question, models):
     if not GEMINI_KEY:
         raise SystemExit("No Gemini key found. Add GOOGLE_API_KEY to the trading bot .env.")
 
-    async with stdio_client(params) as (read, write):
-        async with ClientSession(read, write) as session:
-            await session.initialize()
-
-            tools = (await session.list_tools()).tools
-            declarations = [
-                types.FunctionDeclaration(
-                    name=tool.name,
-                    description=tool.description or "",
-                    parameters=gemini_schema(tool.inputSchema),
-                )
-                for tool in tools
-            ]
-
-            # The system prompt comes from the MCP server, so both repos use the same prompt.
-            prompt = await session.get_prompt("research_prompt")
-            system = "\n".join(getattr(msg.content, "text", "") for msg in prompt.messages).strip()
-
-            client = genai.Client(
-                api_key=GEMINI_KEY,
-                http_options=types.HttpOptions(timeout=30_000),
+    async with open_session() as session:
+        tools = (await session.list_tools()).tools
+        declarations = [
+            types.FunctionDeclaration(
+                name=tool.name,
+                description=tool.description or "",
+                parameters=gemini_schema(tool.inputSchema),
             )
-            config = types.GenerateContentConfig(
-                system_instruction=system,
-                tools=[types.Tool(function_declarations=declarations)],
-                temperature=0.2,
-            )
-            contents = [types.Content(role="user", parts=[types.Part.from_text(text=question)])]
+            for tool in tools
+        ]
 
-            print(f"Models: {' -> '.join(models)} | MCP tools: {', '.join(t.name for t in tools)} | max steps: {MAX_STEPS}")
-            print(f"Question: {question}\n")
+        # The system prompt comes from the MCP server, so both repos use the same prompt.
+        prompt = await session.get_prompt("research_prompt")
+        system = "\n".join(getattr(msg.content, "text", "") for msg in prompt.messages).strip()
 
-            for step in range(1, MAX_STEPS + 1):
-                response = await generate(client, models, contents, config)
-                calls = response.function_calls or []
+        client = genai.Client(
+            api_key=GEMINI_KEY,
+            http_options=types.HttpOptions(timeout=30_000),
+        )
+        config = types.GenerateContentConfig(
+            system_instruction=system,
+            tools=[types.Tool(function_declarations=declarations)],
+            temperature=0.2,
+        )
+        contents = [types.Content(role="user", parts=[types.Part.from_text(text=question)])]
 
-                if not calls:
-                    answer = text_parts(response)
-                    print(f"--- final answer (step {step}) ---\n{answer}")
-                    return 0 if answer else 1
+        print(f"Models: {' -> '.join(models)} | MCP tools: {', '.join(t.name for t in tools)} | max steps: {MAX_STEPS}")
+        print(f"Question: {question}\n")
 
-                contents.append(response.candidates[0].content)
-                thought = text_parts(response)
-                if thought:
-                    print(f"[step {step}] model says: {thought[:200]}")
+        for step in range(1, MAX_STEPS + 1):
+            response = await generate(client, models, contents, config)
+            calls = response.function_calls or []
 
-                tool_parts = []
-                for call in calls:
-                    args = dict(call.args or {})
-                    print(f"[step {step}] tool call: {call.name}({json.dumps(args)})")
-                    data = tool_data(await session.call_tool(call.name, args))
-                    print(f"[step {step}] tool result: {json.dumps(data, default=str)[:300]}")
-                    tool_parts.append(
-                        types.Part.from_function_response(
-                            name=call.name,
-                            response={"result": data},
-                        )
+            if not calls:
+                answer = text_parts(response)
+                print(f"--- final answer (step {step}) ---\n{answer}")
+                return 0 if answer else 1
+
+            contents.append(response.candidates[0].content)
+            thought = text_parts(response)
+            if thought:
+                print(f"[step {step}] model says: {thought[:200]}")
+
+            tool_parts = []
+            for call in calls:
+                args = dict(call.args or {})
+                print(f"[step {step}] tool call: {call.name}({json.dumps(args)})")
+                data = tool_data(await session.call_tool(call.name, args))
+                print(f"[step {step}] tool result: {json.dumps(data, default=str)[:300]}")
+                tool_parts.append(
+                    types.Part.from_function_response(
+                        name=call.name,
+                        response={"result": data},
                     )
-                contents.append(types.Content(role="user", parts=tool_parts))
+                )
+            contents.append(types.Content(role="user", parts=tool_parts))
 
-            print(f"Stopped: reached MAX_STEPS ({MAX_STEPS}) without a final answer.")
-            return 1
+        print(f"Stopped: reached MAX_STEPS ({MAX_STEPS}) without a final answer.")
+        return 1
 
 
 def parse_args(argv):
@@ -316,16 +353,15 @@ def main():
         print(USAGE)
         return 0
 
-    params = server_params()
     if words[0] == "list":
-        return asyncio.run(cmd_list(params))
+        return asyncio.run(cmd_list())
     if words[0] == "call":
         if len(words) < 2:
             raise SystemExit("Usage: mcp_research.py call <tool> [key=value ...]")
-        return asyncio.run(cmd_call(params, words[1], words[2:]))
+        return asyncio.run(cmd_call(words[1], words[2:]))
 
     question = " ".join(words).strip()
-    return asyncio.run(cmd_ask(params, question, models))
+    return asyncio.run(cmd_ask(question, models))
 
 
 if __name__ == "__main__":

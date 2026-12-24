@@ -1,9 +1,11 @@
 import hmac
 import json
 import os
+import sys
 import time
 from fastapi import FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
 import threading
 from datetime import datetime
 import requests
@@ -185,6 +187,61 @@ def trigger_scheduled_research(
     ):
         raise HTTPException(status_code=401, detail="Invalid research trigger token.")
     return trigger_research(reason="cron_job_org")
+
+class AskRequest(BaseModel):
+    question: str
+
+
+ASK_TOKEN = (os.getenv("ASK_TOKEN") or "").strip()
+_explainer = None
+_explainer_error = None
+
+
+def _get_explainer():
+    """Import tools/bot_explainer.py once, on first use."""
+    global _explainer, _explainer_error
+    if _explainer is not None or _explainer_error is not None:
+        return _explainer
+    try:
+        tools_dir = os.path.join(_REPO_ROOT, "tools")
+        if tools_dir not in sys.path:
+            sys.path.insert(0, tools_dir)
+        import bot_explainer
+        _explainer = bot_explainer
+    except Exception as exc:
+        _explainer_error = f"{type(exc).__name__}: {exc}"
+        print(f"[ASK] explainer import failed: {_explainer_error}")
+    return _explainer
+
+
+@api.post("/ask")
+async def ask_explainer(body: AskRequest, x_ask_token: str | None = Header(default=None)):
+    """Read-only question about the bot and live market data.
+
+    Uses the same read-only explainer as tools/bot_explainer.py. The research
+    tools come from market-brief-agent over MCP (the public Render URL when
+    RESEARCH_MCP_URL is set). The model only writes text; it cannot trade.
+    Set ASK_TOKEN to require the X-Ask-Token header. Without it the route is open.
+    """
+    if ASK_TOKEN and (not x_ask_token or not hmac.compare_digest(x_ask_token, ASK_TOKEN)):
+        raise HTTPException(status_code=401, detail="Invalid ask token.")
+    question = (body.question or "").strip()
+    if not question:
+        raise HTTPException(status_code=400, detail="question is empty.")
+    if len(question) > 600:
+        raise HTTPException(status_code=400, detail="question is too long. Keep it under 600 characters.")
+    explainer = _get_explainer()
+    if explainer is None:
+        raise HTTPException(status_code=503, detail=f"explainer is not available: {_explainer_error}")
+    try:
+        answer = await explainer.run_agent(question)
+    except Exception as exc:
+        print(f"[ASK] failed: {type(exc).__name__}: {exc}")
+        raise HTTPException(status_code=502, detail=f"explainer failed: {type(exc).__name__}: {exc}")
+    if not answer:
+        raise HTTPException(status_code=504, detail="no answer from explainer. Try again.")
+    return {"question": question, "answer": answer}
+
 
 @api.post("/clear_research")
 def clear_research():

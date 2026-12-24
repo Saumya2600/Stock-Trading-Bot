@@ -32,3 +32,7 @@ services:
         value: actions
       - key: RESEARCH_SCHEDULER
         value: off
+      - key: RESEARCH_MCP_URL
+        value: https://market-brief-agent.onrender.com/mcp
+      - key: EXPLAINER_REMOTE_DATA
+        value: "on"

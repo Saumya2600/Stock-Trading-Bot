@@ -13,9 +13,12 @@ It uses the same plain-Python agent pattern as market-brief-agent:
 6. Stop after MAX_STEPS so a confused model cannot run forever.
 
 It also loads the read-only research tools from market-brief-agent over MCP
-(quote, news, top movers, compare, fundamentals, technicals, sector rank).
-The MCP server (market-brief-agent/mcp_server.py) is started as a subprocess.
-If it is not found, the explainer still runs with its own bot tools.
+(quote, news, top movers, compare, fundamentals, technicals, sector rank,
+research brief, watchlist snapshot, risk check). By default the MCP server
+(market-brief-agent/mcp_server.py) is started as a subprocess. Set
+RESEARCH_MCP_URL=https://market-brief-agent.onrender.com/mcp to use the public
+HTTPS server instead (no local market-brief-agent folder needed). If the MCP
+server is not reachable, the explainer still runs with its own bot tools.
 
 Safety: every tool here is READ-ONLY. It reads data/*.json and the Alpaca
 paper account (GET only). It cannot place orders, close positions, or change
@@ -30,8 +33,10 @@ Run it from the repo root (same as the other tools/ scripts):
 import asyncio
 import contextlib
 import json
+import os
 import re
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -40,8 +45,6 @@ import requests
 from google import genai
 from google.genai import errors as genai_errors
 from google.genai import types
-from mcp import ClientSession
-from mcp.client.stdio import stdio_client
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))  # tools/ folder
 import mcp_research  # noqa: E402  (MCP client helpers for market-brief-agent)
@@ -80,7 +83,7 @@ Use the tools to get facts before you state anything. Never invent prices, posit
 You cannot place orders, close positions, change files or trigger workflows. If asked to trade or change something, say that you cannot.
 Always quote the saved data's timestamp when you talk about "today".
 When you explain why the bot did or did not buy, use the facts from explain_no_buy_today: regime limits, open positions vs the cap, picks with grade >= 55, price floor $5, and whether the market is open. Name the rule that blocks a buy. If the saved data shows no blocker, say that, and name what the tools cannot see: a trade cycle that has not run yet, the pump guard, duplicate skip, position size or cash.
-You also have read-only research tools from market-brief-agent: get_quote, get_news, get_top_movers, compare_tickers, get_fundamentals, get_technicals and rank_sector. Use them for live market facts. A sector score is a data score, not a prediction and not a buy signal.
+You also have read-only research tools from market-brief-agent over MCP (for example get_quote, get_news, get_top_movers, compare_tickers, get_fundamentals, get_technicals, rank_sector, get_research_brief, get_watchlist_snapshot and check_risk). Use them for live market facts and for risk or concentration questions. A score is a data score, not a prediction and not a buy signal.
 Keep it short. End with: "Not financial advice."
 """
 
@@ -90,8 +93,35 @@ Keep it short. End with: "Not financial advice."
 # ---------------------------------------------------------------------------
 
 def _read_json(name):
+    """Read a saved data file. On a cloud host, read the committed copy first.
+
+    Render does not redeploy for data commits, so the local checkout can be
+    stale. Set EXPLAINER_REMOTE_DATA=on (the bot render.yaml does) to read
+    DATA_SOURCE_URL with a 60 second cache, then fall back to the local file.
+    """
+    remote = os.getenv("EXPLAINER_REMOTE_DATA", "").strip().lower() in ("1", "true", "yes", "on")
+    if remote:
+        source = (os.getenv("DATA_SOURCE_URL") or "https://raw.githubusercontent.com/Saumya2600/Stock-Trading-Bot/main").rstrip("/")
+        if not source.endswith("/data"):
+            source = f"{source}/data"
+        cached = _REMOTE_DATA_CACHE.get(name)
+        now = time.time()
+        if cached and now - cached[0] < 60:
+            return cached[1]
+        try:
+            res = requests.get(f"{source}/{name}", timeout=5)
+            if res.ok:
+                data = res.json()
+                _REMOTE_DATA_CACHE[name] = (now, data)
+                return data
+            print(f"[DATA] {name}: HTTP {res.status_code} from data source")
+        except Exception as exc:
+            print(f"[DATA] {name}: remote read failed: {exc}")
     with open(DATA / name, encoding="utf-8") as fh:
         return json.load(fh)
+
+
+_REMOTE_DATA_CACHE = {}
 
 
 def _alpaca_headers():
@@ -552,21 +582,15 @@ def parse_args(argv):
 
 
 async def open_research_session(stack):
-    """Start the market-brief-agent MCP server and return (session, research dict).
+    """Open the market-brief-agent MCP server and return (session, research dict).
 
-    research maps each MCP tool name to its Gemini declaration. Returns
-    (None, {}) when the server is not found or cannot start, so the bot tools
-    still work.
+    Uses the public HTTPS server when RESEARCH_MCP_URL is set, otherwise starts
+    the local market-brief-agent/mcp_server.py over stdio. research maps each
+    MCP tool name to its Gemini declaration. Returns (None, {}) when the server
+    is not found or cannot connect, so the bot tools still work.
     """
     try:
-        params = mcp_research.server_params()
-    except SystemExit as exc:
-        print(f"[research MCP off] {exc}")
-        return None, {}
-    try:
-        read, write = await stack.enter_async_context(stdio_client(params))
-        session = await stack.enter_async_context(ClientSession(read, write))
-        await session.initialize()
+        session = await stack.enter_async_context(mcp_research.open_session())
         tools = (await session.list_tools()).tools
     except BaseException as exc:  # MCP task groups can raise ExceptionGroup
         if isinstance(exc, (KeyboardInterrupt, SystemExit)):
