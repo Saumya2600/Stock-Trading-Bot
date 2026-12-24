@@ -3,45 +3,45 @@
         "data": {
             "sector": "Technology",
             "industry": "Semiconductors",
-            "pe": 15.65,
+            "pe": 15.86,
             "peg": 0.16,
             "debt_to_equity": 0.15,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-23T19:34:09.479826"
+        "updated_at": "2026-12-24T01:37:06.315099"
     },
-    "VOO": {
+    "SNDK": {
         "data": {
-            "sector": "Unknown",
-            "industry": "Unknown",
-            "pe": 22.23,
+            "sector": "Technology",
+            "industry": "Computer Hardware",
+            "pe": 5.84,
             "peg": 0,
-            "debt_to_equity": 0,
-            "description": "The fund manager employs an indexing investment approach designed to track the performance of the Standard & Poor's 500 Index, a widely recognized benchmark of U.S. stock market performance that is do..."
+            "debt_to_equity": 0.01,
+            "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The co..."
         },
-        "updated_at": "2026-12-23T19:34:13.694444"
+        "updated_at": "2026-12-24T01:37:12.503200"
     },
     "PATH": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 18.24,
+            "pe": 18.35,
             "peg": 1.12,
             "debt_to_equity": 0.04,
             "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
         },
-        "updated_at": "2026-12-23T19:34:17.754912"
+        "updated_at": "2026-12-24T01:37:16.798453"
     },
-    "AMZN": {
+    "OKTA": {
         "data": {
-            "sector": "Consumer Cyclical",
-            "industry": "Internet Retail",
-            "pe": 22.01,
-            "peg": 0.59,
-            "debt_to_equity": 0.5,
-            "description": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates t..."
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 125.58,
+            "peg": 1.19,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
         },
-        "updated_at": "2026-12-23T19:34:21.883535"
+        "updated_at": "2026-12-24T01:37:21.145957"
     },
     "NBIS": {
         "data": {
@@ -52,39 +52,39 @@
             "debt_to_equity": 1.31,
             "description": "Nebius Group N.V., a technology company, engages in building full-stack infrastructure to service the global AI industry in the United States, the United Kingdom, and internationally. It offers Nebius..."
         },
-        "updated_at": "2026-12-23T19:34:25.981008"
+        "updated_at": "2026-12-24T01:37:30.667160"
     },
-    "CRWD": {
+    "CRM": {
         "data": {
             "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 2136.92,
+            "industry": "Software - Application",
+            "pe": 13.71,
+            "peg": 0.31,
+            "debt_to_equity": 1.03,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
+        },
+        "updated_at": "2026-12-24T01:37:35.039073"
+    },
+    "USAR": {
+        "data": {
+            "sector": "Basic Materials",
+            "industry": "Other Industrial Metals & Mining",
+            "pe": 0,
             "peg": 0,
             "debt_to_equity": 0.14,
-            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
+            "description": "USA Rare Earth, Inc. engages in mining, processing, and supplying rare earths and other critical minerals in the United States, Europe, and Asia. It primarily explores neodymium, dysprosium, terbium, ..."
         },
-        "updated_at": "2026-12-23T19:34:30.026553"
+        "updated_at": "2026-12-24T01:37:39.515574"
     },
-    "TSLA": {
-        "data": {
-            "sector": "Consumer Cyclical",
-            "industry": "Auto Manufacturers",
-            "pe": 415.23,
-            "peg": 38.59,
-            "debt_to_equity": 0.18,
-            "description": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in tw..."
-        },
-        "updated_at": "2026-12-23T19:34:34.040673"
-    },
-    "SPY": {
+    "SOXL": {
         "data": {
             "sector": "Unknown",
             "industry": "Unknown",
-            "pe": 22.23,
+            "pe": 24.09,
             "peg": 0,
             "debt_to_equity": 0,
-            "description": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the \u201cPortfolio\u201d), with the weight of each stock in the Portfolio substan..."
+            "description": "The fund invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily levera..."
         },
-        "updated_at": "2026-12-23T19:34:38.101153"
+        "updated_at": "2026-12-24T01:37:43.828023"
     }
 }
