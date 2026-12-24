@@ -1,7 +1,19 @@
 # Sam’s Lab · Trading Intelligence
 
+**Live dashboard:** https://sam-research-trading.vercel.app/ · **Research MCP server:** https://market-brief-agent.onrender.com/ ([source](https://github.com/Saumya2600/market-brief-agent)) · [MIT License](LICENSE)
+
 An autonomous deep-research stock bot running against an Alpaca **paper** account, with a
 React dashboard that surfaces its reasoning, picks and portfolio state.
+
+![Sam's Lab Intelligence Hub dashboard](screenshots/01-hub.png)
+
+**Try the read-only explainer:** `POST /ask` on the live API. It reads bot data and live facts from the public MCP server, and it cannot trade.
+
+```bash
+curl -X POST https://stock-trading-bot-bo95.onrender.com/ask \
+  -H "Content-Type: application/json" \
+  -d '{"question": "Why did the bot not buy today?"}'
+```
 
 The bot scans the market for momentum and low-float candidates, reads filings and social
 chatter, scores every name with Gemini, and only trades what clears its own grade
@@ -26,7 +38,9 @@ threshold. Every decision, including the ones it rejects, ends up on the dashboa
 | `backend/` | FastAPI server, Lumibot strategy, research engine, state and schedulers |
 | `frontend/` | React + Vite dashboard (GSAP motion layer, Supabase auth) |
 | `docs/` | Deployment guides (`DEPLOYMENT_GUIDE.md`, `DEPLOY_ORACLE_FREE.md`) |
-| `tools/` | Standalone diagnostic scripts, run by hand, never by the app |
+| `ARCHITECTURE.md` | Full system design: data flow, guardrails, schedules and file map |
+| `screenshots/` | Dashboard screenshots used in this README |
+| `tools/` | Standalone diagnostic scripts, run by hand, never by the app; `bot_explainer.py` and `mcp_research.py` serve `POST /ask` |
 | `.github/workflows/` | The three scheduled jobs that drive the bot |
 | `data/` | **Committed runtime state JSON** — written by the bot and CI; mirrored into `frontend/public/` |
 | `render.yaml` / `vercel.json` | Hosting configuration for each half |
@@ -126,7 +140,7 @@ deliberately tracked — do not add them to `.gitignore`.
 (GET only) and live market facts from the market-brief-agent MCP server.
 
 ```bash
-curl -X POST https://YOUR-BOT-SERVICE.onrender.com/ask \
+curl -X POST https://stock-trading-bot-bo95.onrender.com/ask \
   -H "Content-Type: application/json" \
   -d '{"question": "Why did the bot not buy today?"}'
 ```
