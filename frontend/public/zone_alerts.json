@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T14:35:36.897316-05:00",
+  "checked_at": "2026-12-24T15:03:47.402673-05:00",
   "session_open": true,
   "quotes": {
     "RY.TO": {
@@ -304,24 +304,21 @@
     "ZEB": "2026-12-24",
     "TD": "2026-12-24"
   },
-  "fresh": [
-    "WCN"
-  ],
+  "fresh": [],
   "already_alerted": [
     "AEM",
     "BCE",
     "CNR",
     "MFC",
     "RY",
+    "WCN",
     "ZEB"
   ],
   "email": {
-    "at": "2026-12-24T14:35:36.897316-05:00",
-    "tickers": [
-      "WCN"
-    ],
-    "status": "sent",
-    "channel": "resend",
+    "at": "2026-12-24T15:03:47.402673-05:00",
+    "tickers": [],
+    "status": "nothing new in zone",
+    "channel": null,
     "error": null
   }
 }
