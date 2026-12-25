@@ -40,6 +40,12 @@ const ENDPOINTS = {
     params: ['status', 'limit', 'direction'],
     private: true,
   },
+  portfolio_history: {
+    base: 'https://paper-api.alpaca.markets',
+    path: '/v2/account/portfolio/history',
+    params: ['period', 'timeframe', 'date_end', 'extended_hours'],
+    private: true,
+  },
 };
 
 function pickFields(value, fields) {
@@ -62,6 +68,17 @@ function filterPrivateResponse(endpoint, payload) {
     return Array.isArray(payload) ? payload.map(order => pickFields(order, [
       'symbol', 'side', 'status', 'filled_at', 'filled_qty', 'qty', 'filled_avg_price',
     ])) : [];
+  }
+
+  if (endpoint === 'portfolio_history') {
+    return {
+      base_value: payload.base_value ?? null,
+      timeframe: payload.timeframe ?? null,
+      timestamp: Array.isArray(payload.timestamp) ? payload.timestamp : [],
+      equity: Array.isArray(payload.equity) ? payload.equity : [],
+      profit_loss: Array.isArray(payload.profit_loss) ? payload.profit_loss : [],
+      profit_loss_pct: Array.isArray(payload.profit_loss_pct) ? payload.profit_loss_pct : [],
+    };
   }
 
   return payload;

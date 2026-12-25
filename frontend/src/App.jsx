@@ -18,6 +18,7 @@ import ExpandableReportCards from '@/components/ExpandableReportCards';
 import DashboardAuthGate from './components/DashboardAuthGate';
 import { useDashboardAuth } from './components/dashboardAuthContext';
 import PageTransition from './components/motion/PageTransition';
+import { Badge } from './components/ui/Badge';
 import { gsap, useGSAP, prefersReducedMotion, EASE } from './lib/gsapSetup';
 
 function ReportsPage() {
@@ -116,12 +117,9 @@ function Sidebar({ isOpen, onClose }) {
       <div className="sidebar-footer">
         <div className="engine-status-card">
           <div className="label-md" style={{ fontSize: '0.7rem', marginBottom: '0.5rem' }}>Engine</div>
-          <div className="engine-status-row">
-            <span className={`status-dot ${botOnline ? 'online' : 'offline'}`} aria-hidden="true" />
-            <span className="engine-status-label" style={{ color: botOnline ? 'var(--primary)' : 'var(--secondary)' }}>
-              {botOnline ? 'ONLINE' : 'OFFLINE'}
-            </span>
-          </div>
+          <Badge tone={botOnline ? 'success' : 'danger'} size="md" dot live={botOnline}>
+            {botOnline ? 'Engine online' : 'Engine offline'}
+          </Badge>
         </div>
         <button className="apple-btn apple-btn-secondary" onClick={logout} style={{ width: '100%' }}>
           <LogOut size={14} aria-hidden="true" /> Sign out

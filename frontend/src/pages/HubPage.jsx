@@ -3,8 +3,13 @@ import { useApp } from '../context/AppContext';
 import { Brain, TrendingUp, Activity, Clock, Zap, ChevronRight, Database, Loader2 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { formatAtlanticDateTime, formatAtlanticTime } from '../lib/dateTime';
+import { BorderBeam } from 'border-beam';
 import Reveal from '../components/motion/Reveal';
-import CountUp from '../components/motion/CountUp';
+import MarketSurface from '../components/MarketSurface';
+import PortfolioHistory from '../components/PortfolioHistory';
+import { Badge } from '../components/ui/Badge';
+import NumberTicker from '../components/ui/NumberTicker';
+import TextReveal from '../components/ui/TextReveal';
 import { gsap, useGSAP, prefersReducedMotion, EASE } from '../lib/gsapSetup';
 
 const money = (value, digits = 2) => {
@@ -65,15 +70,33 @@ function HeroBento({ performance, positions, tradeHistory, reportCount, botOnlin
 
   return (
     <div className="hero-bento" ref={root}>
-      <div className="hero-bento-main glass-card">
+      {/* Border beam (libraries.dev, MIT): the glow rides the edge only while the engine is online. */}
+      <BorderBeam
+        className="hero-bento-main glass-card"
+        theme="dark"
+        colorVariant="mono"
+        size="md"
+        duration={5}
+        strength={0.6}
+        glowSize={0.8}
+        borderRadius={16}
+        active={botOnline}
+      >
         <div className="hero-bento-eyebrow">
-          <span className={`status-dot ${botOnline ? 'online' : 'offline'}`} aria-hidden="true" />
-          <span className="label-md">Intelligence engine</span>
+          <Badge tone={botOnline ? 'success' : 'danger'} size="sm" dot live={botOnline}>
+            {botOnline ? 'Engine online' : 'Engine offline'}
+          </Badge>
         </div>
         {hasPerf ? (
           <>
             <div className="hero-alpha" style={{ color: isWinning ? 'var(--primary)' : 'var(--secondary)' }}>
-              <CountUp value={Number(alpha)} decimals={2} prefix={isWinning ? '+' : ''} suffix="%" duration={1.4} />
+              <span>{Number(alpha) >= 0 ? '+' : '−'}</span>
+              <NumberTicker
+                value={Math.abs(Number(alpha))}
+                format={{ minimumFractionDigits: 2, maximumFractionDigits: 2 }}
+                duration={1200}
+              />
+              <span>%</span>
             </div>
             <div className="label-md" style={{ marginTop: '0.4rem' }}>Alpha vs SPY</div>
           </>
@@ -90,14 +113,19 @@ function HeroBento({ performance, positions, tradeHistory, reportCount, botOnlin
             </div>
           </div>
         )}
-      </div>
+      </BorderBeam>
 
       <div className="hero-bento-stats">
         <div className="glass-card hero-stat-card">
           <TrendingUp size={15} style={{ color: 'var(--primary)' }} aria-hidden="true" />
           <StatCell
             label="Bot ROI"
-            value={hasPerf ? <CountUp value={performance.bot_roi} decimals={2} suffix="%" /> : '—'}
+            value={hasPerf ? (
+              <>
+                <NumberTicker value={performance.bot_roi} format={{ minimumFractionDigits: 2, maximumFractionDigits: 2 }} />
+                <span>%</span>
+              </>
+            ) : '—'}
             accent={hasPerf ? (performance.bot_roi >= 0 ? 'var(--primary)' : 'var(--secondary)') : undefined}
           />
         </div>
@@ -105,18 +133,23 @@ function HeroBento({ performance, positions, tradeHistory, reportCount, botOnlin
           <Activity size={15} style={{ color: 'var(--tertiary)' }} aria-hidden="true" />
           <StatCell
             label={positions?.positions?.length ? 'Portfolio' : 'Paper cash'}
-            value={portfolioValue > 0 ? <CountUp value={portfolioValue} prefix="$" /> : '—'}
+            value={portfolioValue > 0 ? (
+              <>
+                <span>$</span>
+                <NumberTicker value={portfolioValue} />
+              </>
+            ) : '—'}
             sub={totalPnL !== 0 ? `${totalPnL >= 0 ? '+' : ''}$${totalPnL.toFixed(0)} P&L` : null}
             accent={portfolioValue > 0 ? (totalPnL >= 0 ? 'var(--primary)' : 'var(--secondary)') : undefined}
           />
         </div>
         <div className="glass-card hero-stat-card">
           <Zap size={15} style={{ color: 'var(--warning)' }} aria-hidden="true" />
-          <StatCell label="Trades" value={tradeHistory.length ? <CountUp value={tradeHistory.length} /> : '—'} sub="since inception" />
+          <StatCell label="Trades" value={tradeHistory.length ? <NumberTicker value={tradeHistory.length} /> : '—'} sub="since inception" />
         </div>
         <div className="glass-card hero-stat-card">
           <Clock size={15} style={{ color: 'var(--on-surface-variant)' }} aria-hidden="true" />
-          <StatCell label="Research" value={reportCount ? <CountUp value={reportCount} /> : '—'} sub="stocks analyzed" />
+          <StatCell label="Research" value={reportCount ? <NumberTicker value={reportCount} /> : '—'} sub="stocks analyzed" />
         </div>
       </div>
     </div>
@@ -234,10 +267,10 @@ function Portfolio({ positions }) {
         </div>
         <div style={{ textAlign: 'right' }}>
           <div style={{ fontSize: '1.6rem', fontWeight: 700, letterSpacing: '-0.03em', color: pnlColor }}>
-            <CountUp
+            <span>{totalPnL >= 0 ? '+$' : '-$'}</span>
+            <NumberTicker
               value={Math.abs(totalPnL)}
-              decimals={2}
-              prefix={totalPnL >= 0 ? '+$' : '-$'}
+              format={{ minimumFractionDigits: 2, maximumFractionDigits: 2 }}
             />
           </div>
           <div className="label-md" style={{ color: pnlColor }}>
@@ -463,7 +496,7 @@ export default function HubPage() {
     <div className="page-enter">
       <header className="hub-hero">
         <div>
-          <h1 className="hub-title">Intelligence Hub</h1>
+          <TextReveal as="h1" className="hub-title" text="Intelligence Hub" by="word" stagger={45} duration={700} />
           <p className="hub-subtitle">Autonomous deep research · SPY alpha tracking</p>
         </div>
         <Link to="/picks" className="supa-badge">
@@ -478,6 +511,10 @@ export default function HubPage() {
         reportCount={reportSymbols.length}
         botOnline={botOnline}
       />
+
+      <PortfolioHistory />
+
+      <MarketSurface />
 
       <ResearchStatus
         researchStatus={researchStatus}

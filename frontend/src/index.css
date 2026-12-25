@@ -725,6 +725,155 @@ img, svg, canvas, video, pre { max-width: 100%; }
 .hub-empty { opacity: 1; }
 .hub-empty-text { color: var(--on-surface-variant); margin: 0.5rem 0 0; font-size: 0.9rem; line-height: 1.6; }
 
+/* ═══════════════════════════════════════════════════════════════
+   Free UI pieces: affectUI (MIT), HorizonX Elastic Mesh (MIT),
+   libraries.dev BorderBeam (MIT). Each has one job here.
+═══════════════════════════════════════════════════════════════ */
+.ui-bdg { --aui-font: var(--font-family); }
+.hero-bento-main[data-beam] { width: 100%; }
+.hero-alpha .ui-nt { --ui-nt-lh: 1em; }
+
+.market-surface {
+  padding: 0;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 320px);
+  align-items: stretch;
+}
+.market-surface__copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.45rem;
+  min-width: 0;
+  padding: 1.25rem 1.4rem;
+}
+.market-surface__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--on-surface-muted);
+}
+.market-surface__label i {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+  opacity: 0.8;
+}
+.market-surface__text {
+  margin: 0;
+  max-width: 52ch;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--on-surface-muted);
+}
+.market-surface__keys {
+  margin: 0;
+  font-size: 0.72rem;
+  color: var(--on-surface-faint);
+}
+.market-surface__stage {
+  position: relative;
+  min-height: 232px;
+  border-left: 1px solid var(--hairline);
+  background: linear-gradient(180deg, #0c120f 0%, #050706 100%);
+}
+.market-surface__loading {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60% 80% at 50% 40%, rgba(63, 255, 139, 0.07), transparent 70%);
+}
+@media (max-width: 760px) {
+  .market-surface { grid-template-columns: minmax(0, 1fr); }
+  .market-surface__stage {
+    min-height: 192px;
+    border-left: 0;
+    border-top: 1px solid var(--hairline);
+  }
+}
+
+/* Portfolio value history: plain SVG chart, mint = gain, coral = loss */
+.perf-hist { display: flex; flex-direction: column; gap: 0.95rem; }
+.perf-hist__head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.4rem;
+}
+.perf-hist__periods { display: flex; gap: 0.35rem; flex-wrap: wrap; }
+.perf-hist__delta {
+  display: flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  font-size: clamp(1.7rem, 1.4rem + 1vw, 2.2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.perf-hist__delta .ui-nt { --ui-nt-lh: 1em; }
+.perf-hist__delta-pct {
+  margin-left: 0.25rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.perf-hist__ends {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.4rem 1.25rem;
+  flex-wrap: wrap;
+  font-size: 0.78rem;
+  color: var(--on-surface-variant);
+}
+.perf-hist__end { display: inline-flex; align-items: baseline; gap: 0.45rem; }
+.perf-hist__end b {
+  color: var(--on-surface);
+  font-weight: 650;
+  letter-spacing: -0.01em;
+  font-variant-numeric: tabular-nums;
+}
+.perf-hist__swatch {
+  align-self: center;
+  display: inline-block;
+  width: 16px;
+  height: 0;
+  border-top: 2px dashed var(--on-surface-faint);
+}
+.perf-hist__swatch--now { border-top-style: solid; }
+.perf-hist__chart { display: block; width: 100%; height: 176px; overflow: visible; }
+.perf-hist__baseline {
+  stroke: var(--on-surface-faint);
+  stroke-width: 1;
+  stroke-dasharray: 4 4;
+  opacity: 0.55;
+}
+.perf-hist__note { margin: 0; font-size: 0.74rem; line-height: 1.5; color: var(--on-surface-faint); }
+.perf-hist__state { display: flex; flex-direction: column; gap: 0.5rem; align-items: flex-start; }
+.perf-hist__skeleton {
+  height: 232px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--hairline);
+  background: linear-gradient(90deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.055), rgba(255, 255, 255, 0.02));
+  background-size: 200% 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .perf-hist__skeleton { animation: none; }
+}
+@media (max-width: 640px) {
+  .perf-hist__chart { height: 140px; }
+}
+
 /* Positions */
 .position-grid {
   display: grid;

@@ -36,7 +36,7 @@ threshold. Every decision, including the ones it rejects, ends up on the dashboa
 | Path | What lives there |
 | --- | --- |
 | `backend/` | FastAPI server, Lumibot strategy, research engine, state and schedulers |
-| `frontend/` | React + Vite dashboard (GSAP motion layer, Supabase auth) |
+| `frontend/` | React + Vite dashboard (GSAP motion layer, Supabase auth, affectUI / HorizonX / libraries.dev pieces) |
 | `docs/` | Deployment guides (`DEPLOYMENT_GUIDE.md`, `DEPLOY_ORACLE_FREE.md`) |
 | `ARCHITECTURE.md` | Full system design: data flow, guardrails, schedules and file map |
 | `screenshots/` | Dashboard screenshots used in this README |
@@ -259,6 +259,11 @@ Environment: `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` (auth and picks persi
 - Motion is handled by GSAP (`frontend/src/lib/gsapSetup.js`, `components/motion/`). Every
   animation is gated behind `prefers-reduced-motion`, and the page root never animates from
   zero opacity, so a throttled tab can never render a blank screen.
+- Three free MIT UI sources each have one job: affectUI (`components/ui/` — Badge for engine
+  status, NumberTicker for the stat figures, TextReveal for the Hub title), HorizonX Drops
+  Elastic Mesh (`components/drops/`, three.js loaded on demand) for the tape-surface figure on
+  the Hub, and libraries.dev BorderBeam, which rides the alpha card edge only while the engine
+  is online. The surface is labelled as an illustration, not market data.
 - To exercise the full animation path on a machine where reduced motion is enabled, append
   `?motion=full` to any URL; `?motion=reduce` forces the calm path.
 - The picks table, sidebar and modal are keyboard operable; the modal traps focus and
