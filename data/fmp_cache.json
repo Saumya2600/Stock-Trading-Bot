@@ -1,36 +1,14 @@
 {
-    "NVDA": {
+    "VOO": {
         "data": {
-            "sector": "Technology",
-            "industry": "Semiconductors",
-            "pe": 15.23,
-            "peg": 0.16,
-            "debt_to_equity": 0.15,
-            "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
-        },
-        "updated_at": "2026-12-24T19:31:01.053882"
-    },
-    "GTLB": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 0,
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 22.46,
             "peg": 0,
             "debt_to_equity": 0,
-            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
+            "description": "The fund manager employs an indexing investment approach designed to track the performance of the Standard & Poor's 500 Index, a widely recognized benchmark of U.S. stock market performance that is do..."
         },
-        "updated_at": "2026-12-24T19:31:05.455731"
-    },
-    "OKTA": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 125.26,
-            "peg": 1.19,
-            "debt_to_equity": 0.01,
-            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
-        },
-        "updated_at": "2026-12-24T19:31:09.624368"
+        "updated_at": "2026-12-25T01:29:38.771380"
     },
     "CRM": {
         "data": {
@@ -41,50 +19,72 @@
             "debt_to_equity": 1.03,
             "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-24T19:31:13.914973"
+        "updated_at": "2026-12-25T01:29:43.344041"
     },
-    "SNDK": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Computer Hardware",
-            "pe": 5.85,
-            "peg": 0,
-            "debt_to_equity": 0.01,
-            "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The co..."
-        },
-        "updated_at": "2026-12-24T19:31:17.948938"
-    },
-    "PATH": {
+    "CRWD": {
         "data": {
             "sector": "Technology",
             "industry": "Software - Infrastructure",
-            "pe": 18.94,
-            "peg": 1.12,
-            "debt_to_equity": 0.04,
-            "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
-        },
-        "updated_at": "2026-12-24T19:31:22.017156"
-    },
-    "USAR": {
-        "data": {
-            "sector": "Basic Materials",
-            "industry": "Other Industrial Metals & Mining",
-            "pe": 0,
+            "pe": 2163.67,
             "peg": 0,
             "debt_to_equity": 0.14,
-            "description": "USA Rare Earth, Inc. engages in mining, processing, and supplying rare earths and other critical minerals in the United States, Europe, and Asia. It primarily explores neodymium, dysprosium, terbium, ..."
+            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
         },
-        "updated_at": "2026-12-24T19:31:26.007753"
+        "updated_at": "2026-12-25T01:29:47.604273"
     },
-    "SNOW": {
+    "GOOGL": {
+        "data": {
+            "sector": "Communication Services",
+            "industry": "Internet Content & Information",
+            "pe": 15.31,
+            "peg": 0.51,
+            "debt_to_equity": 0.22,
+            "description": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Clou..."
+        },
+        "updated_at": "2026-12-25T01:29:57.173662"
+    },
+    "SOXL": {
+        "data": {
+            "sector": "Unknown",
+            "industry": "Unknown",
+            "pe": 23.32,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "The fund invests at least 80% of its net assets in financial instruments, such as swap agreements, securities of the index, and ETFs that track the index, that, in combination, provide 3X daily levera..."
+        },
+        "updated_at": "2026-12-25T01:30:01.431030"
+    },
+    "SPCX": {
+        "data": {
+            "sector": "Industrials",
+            "industry": "Aerospace & Defense",
+            "pe": 646.46,
+            "peg": 0,
+            "debt_to_equity": 0.22,
+            "description": "Space Exploration Technologies Corp. provides satellite-based broadband services in the United States, Ireland, Canada, and internationally. It operates through three operating segments: Space, Connec..."
+        },
+        "updated_at": "2026-12-25T01:30:05.708426"
+    },
+    "AM": {
+        "data": {
+            "sector": "Energy",
+            "industry": "Oil & Gas Midstream",
+            "pe": 15.29,
+            "peg": 0.95,
+            "debt_to_equity": 1.45,
+            "description": "Antero Midstream Corporation owns, operates, and develops midstream energy assets in the Appalachian Basin. It operates in two segments, Gathering and Processing, and Water Handling. The gathering and..."
+        },
+        "updated_at": "2026-12-25T01:30:10.020020"
+    },
+    "OKTA": {
         "data": {
             "sector": "Technology",
-            "industry": "Software - Application",
-            "pe": 0,
-            "peg": 0,
-            "debt_to_equity": 4.86,
-            "description": "Snowflake Inc. provides a cloud-based data platform for various organizations in the United States and internationally. The company's platform includes artificial intelligence (AI) Data Cloud, which e..."
+            "industry": "Software - Infrastructure",
+            "pe": 102.89,
+            "peg": 1.19,
+            "debt_to_equity": 0.01,
+            "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
         },
-        "updated_at": "2026-12-24T19:31:35.343426"
+        "updated_at": "2026-12-25T01:30:13.447020"
     }
 }
