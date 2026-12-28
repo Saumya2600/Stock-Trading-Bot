@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28T09:35:40.613847-05:00",
+  "checked_at": "2026-12-28T10:05:16.623932-05:00",
   "session_open": true,
   "quotes": {
     "RY.TO": {
@@ -166,10 +166,6 @@
       "price": 27.53,
       "as_of": "2026-12-24 12:45:00-05:00"
     },
-    "ZAG.TO": {
-      "price": 13.57,
-      "as_of": "2026-12-24 12:45:00-05:00"
-    },
     "CASH.TO": {
       "price": 50.09,
       "as_of": "2026-12-24 12:45:00-05:00"
@@ -304,29 +300,21 @@
     "ZEB": "2026-12-28",
     "TD": "2026-12-24"
   },
-  "fresh": [
-    "RY",
-    "MFC",
-    "CNR",
-    "WCN",
+  "fresh": [],
+  "already_alerted": [
     "AEM",
     "BCE",
+    "CNR",
+    "MFC",
+    "RY",
+    "WCN",
     "ZEB"
   ],
-  "already_alerted": [],
   "email": {
-    "at": "2026-12-28T09:35:40.613847-05:00",
-    "tickers": [
-      "RY",
-      "MFC",
-      "CNR",
-      "WCN",
-      "AEM",
-      "BCE",
-      "ZEB"
-    ],
-    "status": "sent",
-    "channel": "resend",
+    "at": "2026-12-28T10:05:16.623932-05:00",
+    "tickers": [],
+    "status": "nothing new in zone",
+    "channel": null,
     "error": null
   }
 }
