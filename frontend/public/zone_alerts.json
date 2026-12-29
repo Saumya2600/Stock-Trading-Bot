@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-29T15:55:48.064760-05:00",
-  "session_open": true,
+  "checked_at": "2026-12-29T16:04:28.971829-05:00",
+  "session_open": false,
   "quotes": {
     "RY.TO": {
       "price": 264.2,
@@ -305,20 +305,11 @@
     "TD": "2026-12-29",
     "BNS": "2026-12-29"
   },
-  "fresh": [],
-  "already_alerted": [
-    "BCE",
-    "BNS",
-    "CVE",
-    "TD",
-    "WCN",
-    "ZAG",
-    "ZEB"
-  ],
+  "note": "Session closed. Nothing was fetched; last quotes and alerts kept.",
   "email": {
-    "at": "2026-12-29T15:55:48.064760-05:00",
+    "at": "2026-12-29T16:04:28.971829-05:00",
     "tickers": [],
-    "status": "nothing new in zone",
+    "status": "session closed",
     "channel": null,
     "error": null
   }
