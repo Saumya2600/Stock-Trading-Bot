@@ -1,4 +1,15 @@
 {
+    "GTLB": {
+        "data": {
+            "sector": "Technology",
+            "industry": "Software - Infrastructure",
+            "pe": 0,
+            "peg": 0,
+            "debt_to_equity": 0,
+            "description": "GitLab Inc., together with its subsidiaries, develops software for the software development lifecycle in the United States, Europe, and the Asia Pacific. The company provides GitLab, an intelligent or..."
+        },
+        "updated_at": "2026-12-29T12:32:11.411342"
+    },
     "PATH": {
         "data": {
             "sector": "Technology",
@@ -8,40 +19,18 @@
             "debt_to_equity": 0.04,
             "description": "UiPath, Inc. provides an automation platform that offers a range of robotic process automation (RPA) solutions primarily in the United States, Romania, the United Kingdom, the Netherlands, and interna..."
         },
-        "updated_at": "2026-12-29T03:49:00.257060"
+        "updated_at": "2026-12-29T12:32:17.075536"
     },
-    "IT": {
+    "CRWV": {
         "data": {
             "sector": "Technology",
-            "industry": "Information Technology Services",
-            "pe": 12.51,
-            "peg": 1.08,
-            "debt_to_equity": 0,
-            "description": "Gartner, Inc. provides business and technology insights to support decision-making and performance on an organization's mission-critical priorities in the United States, Canada, Europe, the Middle Eas..."
-        },
-        "updated_at": "2026-12-29T03:49:04.487119"
-    },
-    "SNDK": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Computer Hardware",
-            "pe": 5.87,
+            "industry": "Software - Infrastructure",
+            "pe": 0,
             "peg": 0,
-            "debt_to_equity": 0.01,
-            "description": "Sandisk Corporation develops, manufactures, and sells data storage devices and solutions using NAND flash technology in the Americas, Europe, the Middle East, Africa, Asia, and internationally. The co..."
+            "debt_to_equity": 16.45,
+            "description": "CoreWeave, Inc. operates as a cloud infrastructure technology company in the United States, Denmark, Middle East and Asia Pacific. The company offers CoreWeave Cloud platform that comprises proprietar..."
         },
-        "updated_at": "2026-12-29T03:49:14.067950"
-    },
-    "AAPL": {
-        "data": {
-            "sector": "Technology",
-            "industry": "Consumer Electronics",
-            "pe": 38.28,
-            "peg": 3.9,
-            "debt_to_equity": 0.84,
-            "description": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers;..."
-        },
-        "updated_at": "2026-12-29T03:49:18.219543"
+        "updated_at": "2026-12-29T12:32:20.971901"
     },
     "OKTA": {
         "data": {
@@ -52,7 +41,29 @@
             "debt_to_equity": 0.01,
             "description": "Okta, Inc. operates as an identity partner in the United States and internationally. It offers Single Sign-on to secure access to cloud and on-premises applications from any device; Adaptive MFA for a..."
         },
-        "updated_at": "2026-12-29T03:49:22.191776"
+        "updated_at": "2026-12-29T12:32:24.899959"
+    },
+    "AMZN": {
+        "data": {
+            "sector": "Consumer Cyclical",
+            "industry": "Internet Retail",
+            "pe": 22.15,
+            "peg": 0.6,
+            "debt_to_equity": 0.5,
+            "description": "Amazon.com, Inc. engages in the retail sale of consumer products, advertising, and subscriptions service through online and physical stores in North America and internationally. The company operates t..."
+        },
+        "updated_at": "2026-12-29T12:32:28.825463"
+    },
+    "RDDT": {
+        "data": {
+            "sector": "Communication Services",
+            "industry": "Internet Content & Information",
+            "pe": 22.87,
+            "peg": 0.19,
+            "debt_to_equity": 0.01,
+            "description": "Reddit, Inc. operates a digital community in the United States and internationally. The company's platform enables user to engage in conversations, explore passions, research new hobbies, exchange goo..."
+        },
+        "updated_at": "2026-12-29T12:32:32.697360"
     },
     "NVDA": {
         "data": {
@@ -63,28 +74,17 @@
             "debt_to_equity": 0.15,
             "description": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and ..."
         },
-        "updated_at": "2026-12-29T03:49:26.222435"
+        "updated_at": "2026-12-29T12:32:36.664882"
     },
-    "DTE": {
-        "data": {
-            "sector": "Utilities",
-            "industry": "Utilities - Regulated Electric",
-            "pe": 20.82,
-            "peg": 1.67,
-            "debt_to_equity": 2.27,
-            "description": "DTE Energy Company engages in energy-related businesses and services. The company operates through four segments: Electric, Gas, DTE Vantage, and Energy Trading. The company's Electric segment generat..."
-        },
-        "updated_at": "2026-12-29T03:49:30.212128"
-    },
-    "CRWD": {
+    "CRM": {
         "data": {
             "sector": "Technology",
-            "industry": "Software - Infrastructure",
-            "pe": 2160.67,
-            "peg": 0,
-            "debt_to_equity": 0.14,
-            "description": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, ..."
+            "industry": "Software - Application",
+            "pe": 13.91,
+            "peg": 0.31,
+            "debt_to_equity": 1.03,
+            "description": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agen..."
         },
-        "updated_at": "2026-12-29T03:49:33.055742"
+        "updated_at": "2026-12-29T12:32:45.759320"
     }
 }
