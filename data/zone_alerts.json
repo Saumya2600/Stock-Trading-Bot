@@ -1,25 +1,25 @@
 {
-  "checked_at": "2026-12-31T15:24:42.787456-05:00",
+  "checked_at": "2026-12-31T15:26:48.111944-05:00",
   "session_open": true,
   "quotes": {
     "RY.TO": {
-      "price": 260.1,
+      "price": 260.14,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "TD.TO": {
-      "price": 156.87,
+      "price": 156.86,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "BNS.TO": {
-      "price": 115.18,
+      "price": 115.24,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "BMO.TO": {
-      "price": 211.7,
+      "price": 211.75,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "NA.TO": {
-      "price": 205.92,
+      "price": 205.95,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "MFC.TO": {
@@ -31,15 +31,15 @@
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "CNQ.TO": {
-      "price": 67.48,
+      "price": 67.47,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "SU.TO": {
-      "price": 99.58,
+      "price": 99.54,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "CVE.TO": {
-      "price": 38.56,
+      "price": 38.55,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "ENB.TO": {
@@ -47,35 +47,35 @@
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "TRP.TO": {
-      "price": 97.59,
+      "price": 97.61,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "CP.TO": {
-      "price": 132.18,
+      "price": 132.11,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "CNR.TO": {
-      "price": 176.4,
+      "price": 176.3,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "WCN.TO": {
-      "price": 250.68,
+      "price": 250.7,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "ATD.TO": {
-      "price": 88.36,
+      "price": 88.37,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "QSR.TO": {
-      "price": 115.15,
+      "price": 115.14,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "L.TO": {
-      "price": 70.5,
+      "price": 70.47,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "SHOP.TO": {
-      "price": 250.13,
+      "price": 250.16,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "CSU.TO": {
@@ -83,15 +83,15 @@
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "TRI.TO": {
-      "price": 146.5,
+      "price": 146.43,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "NTR.TO": {
-      "price": 95.18,
+      "price": 95.17,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "AEM.TO": {
-      "price": 240.6,
+      "price": 240.69,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "BCE.TO": {
@@ -107,7 +107,7 @@
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "VFV.TO": {
-      "price": 186.1,
+      "price": 186.05,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "QQC.TO": {
@@ -155,7 +155,7 @@
       "as_of": "2026-12-31 15:00:00-05:00"
     },
     "ZEB.TO": {
-      "price": 68.52,
+      "price": 68.54,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "XIT.TO": {
@@ -163,7 +163,7 @@
       "as_of": "2026-12-31 13:00:00-05:00"
     },
     "XEG.TO": {
-      "price": 27.98,
+      "price": 27.97,
       "as_of": "2026-12-31 15:15:00-05:00"
     },
     "ZAG.TO": {
@@ -177,52 +177,64 @@
   },
   "entries": [
     {
+      "ticker": "BNS",
+      "symbol": "BNS.TO",
+      "kind": "Stock",
+      "price": 115.24,
+      "zone_low": 115.21,
+      "zone_high": 116.47,
+      "stop": 110.64,
+      "target_one": 121.77,
+      "as_of": "2026-12-31 15:15:00-05:00",
+      "sentence": "BNS at $115.24 is inside its $115.21-$116.47 buy zone (stop $110.64, first target $121.77)."
+    },
+    {
       "ticker": "CNR",
       "symbol": "CNR.TO",
       "kind": "Stock",
-      "price": 176.4,
+      "price": 176.3,
       "zone_low": 175.19,
       "zone_high": 177.34,
       "stop": 167.0,
       "target_one": 184.7,
       "as_of": "2026-12-31 15:15:00-05:00",
-      "sentence": "CNR at $176.40 is inside its $175.19-$177.34 buy zone (stop $167.00, first target $184.70)."
+      "sentence": "CNR at $176.30 is inside its $175.19-$177.34 buy zone (stop $167.00, first target $184.70)."
     },
     {
       "ticker": "CP",
       "symbol": "CP.TO",
       "kind": "Stock",
-      "price": 132.18,
+      "price": 132.11,
       "zone_low": 130.71,
       "zone_high": 132.32,
       "stop": 124.65,
       "target_one": 137.66,
       "as_of": "2026-12-31 15:15:00-05:00",
-      "sentence": "CP at $132.18 is inside its $130.71-$132.32 buy zone (stop $124.65, first target $137.66)."
+      "sentence": "CP at $132.11 is inside its $130.71-$132.32 buy zone (stop $124.65, first target $137.66)."
     },
     {
       "ticker": "CVE",
       "symbol": "CVE.TO",
       "kind": "Stock",
-      "price": 38.56,
+      "price": 38.55,
       "zone_low": 37.85,
       "zone_high": 38.59,
       "stop": 35.25,
       "target_one": 41.15,
       "as_of": "2026-12-31 15:15:00-05:00",
-      "sentence": "CVE at $38.56 is inside its $37.85-$38.59 buy zone (stop $35.25, first target $41.15)."
+      "sentence": "CVE at $38.55 is inside its $37.85-$38.59 buy zone (stop $35.25, first target $41.15)."
     },
     {
       "ticker": "L",
       "symbol": "L.TO",
       "kind": "Stock",
-      "price": 70.5,
+      "price": 70.47,
       "zone_low": 69.75,
       "zone_high": 70.72,
       "stop": 67.81,
       "target_one": 72.17,
       "as_of": "2026-12-31 15:15:00-05:00",
-      "sentence": "L at $70.50 is inside its $69.75-$70.72 buy zone (stop $67.81, first target $72.17)."
+      "sentence": "L at $70.47 is inside its $69.75-$70.72 buy zone (stop $67.81, first target $72.17)."
     },
     {
       "ticker": "MFC",
@@ -240,37 +252,37 @@
       "ticker": "NTR",
       "symbol": "NTR.TO",
       "kind": "Stock",
-      "price": 95.18,
+      "price": 95.17,
       "zone_low": 94.72,
       "zone_high": 96.18,
       "stop": 90.95,
       "target_one": 100.13,
       "as_of": "2026-12-31 15:15:00-05:00",
-      "sentence": "NTR at $95.18 is inside its $94.72-$96.18 buy zone (stop $90.95, first target $100.13)."
+      "sentence": "NTR at $95.17 is inside its $94.72-$96.18 buy zone (stop $90.95, first target $100.13)."
     },
     {
       "ticker": "TD",
       "symbol": "TD.TO",
       "kind": "Stock",
-      "price": 156.87,
+      "price": 156.86,
       "zone_low": 156.86,
       "zone_high": 158.66,
       "stop": 150.51,
       "target_one": 168.0,
       "as_of": "2026-12-31 15:15:00-05:00",
-      "sentence": "TD at $156.87 is inside its $156.86-$158.66 buy zone (stop $150.51, first target $168.00)."
+      "sentence": "TD at $156.86 is inside its $156.86-$158.66 buy zone (stop $150.51, first target $168.00)."
     },
     {
       "ticker": "WCN",
       "symbol": "WCN.TO",
       "kind": "Stock",
-      "price": 250.68,
+      "price": 250.7,
       "zone_low": 249.22,
       "zone_high": 253.24,
       "stop": 240.22,
       "target_one": 261.3,
       "as_of": "2026-12-31 15:15:00-05:00",
-      "sentence": "WCN at $250.68 is inside its $249.22-$253.24 buy zone (stop $240.22, first target $261.30)."
+      "sentence": "WCN at $250.70 is inside its $249.22-$253.24 buy zone (stop $240.22, first target $261.30)."
     },
     {
       "ticker": "XAW",
@@ -355,6 +367,7 @@
   },
   "fresh": [],
   "already_alerted": [
+    "BNS",
     "CNR",
     "CP",
     "CVE",
@@ -368,7 +381,7 @@
     "XGRO"
   ],
   "email": {
-    "at": "2026-12-31T15:24:42.787456-05:00",
+    "at": "2026-12-31T15:26:48.111944-05:00",
     "tickers": [],
     "status": "nothing new in zone",
     "channel": null,
