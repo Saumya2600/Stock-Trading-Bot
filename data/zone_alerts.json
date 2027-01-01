@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T14:03:42.916410-05:00",
+  "checked_at": "2027-01-01T14:14:09.650599-05:00",
   "session_open": true,
   "quotes": {
     "RY.TO": {
@@ -52,6 +52,10 @@
     },
     "CP.TO": {
       "price": 132.18,
+      "as_of": "2026-12-31 15:45:00-05:00"
+    },
+    "CNR.TO": {
+      "price": 176.36,
       "as_of": "2026-12-31 15:45:00-05:00"
     },
     "WCN.TO": {
@@ -183,6 +187,18 @@
       "target_one": 120.74,
       "as_of": "2026-12-31 15:45:00-05:00",
       "sentence": "BNS at $115.09 is inside its $114.98-$116.20 buy zone (stop $110.65, first target $120.74)."
+    },
+    {
+      "ticker": "CNR",
+      "symbol": "CNR.TO",
+      "kind": "Stock",
+      "price": 176.36,
+      "zone_low": 174.85,
+      "zone_high": 176.96,
+      "stop": 167.01,
+      "target_one": 184.7,
+      "as_of": "2026-12-31 15:45:00-05:00",
+      "sentence": "CNR at $176.36 is inside its $174.85-$176.96 buy zone (stop $167.01, first target $184.70)."
     },
     {
       "ticker": "L",
@@ -328,6 +344,7 @@
   "fresh": [],
   "already_alerted": [
     "BNS",
+    "CNR",
     "L",
     "MFC",
     "NA",
@@ -338,7 +355,7 @@
     "XGRO"
   ],
   "email": {
-    "at": "2027-01-01T14:03:42.916410-05:00",
+    "at": "2027-01-01T14:14:09.650599-05:00",
     "tickers": [],
     "status": "nothing new in zone",
     "channel": null,
