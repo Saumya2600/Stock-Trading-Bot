@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T15:13:56.401183-05:00",
+  "checked_at": "2027-01-01T15:33:32.214074-05:00",
   "session_open": true,
   "quotes": {
     "RY.TO": {
@@ -116,10 +116,6 @@
     },
     "XGRO.TO": {
       "price": 37.6,
-      "as_of": "2026-12-31 15:45:00-05:00"
-    },
-    "XBAL.TO": {
-      "price": 35.06,
       "as_of": "2026-12-31 15:45:00-05:00"
     },
     "XIC.TO": {
@@ -273,18 +269,6 @@
       "sentence": "WCN at $250.63 is inside its $248.85-$252.72 buy zone (stop $240.27, first target $261.24)."
     },
     {
-      "ticker": "XBAL",
-      "symbol": "XBAL.TO",
-      "kind": "ETF",
-      "price": 35.06,
-      "zone_low": 34.92,
-      "zone_high": 35.1,
-      "stop": 34.31,
-      "target_one": 35.42,
-      "as_of": "2026-12-31 15:45:00-05:00",
-      "sentence": "XBAL at $35.06 is inside its $34.92-$35.10 buy zone (stop $34.31, first target $35.42)."
-    },
-    {
       "ticker": "XGRO",
       "symbol": "XGRO.TO",
       "kind": "ETF",
@@ -351,11 +335,10 @@
     "NTR",
     "TD",
     "WCN",
-    "XBAL",
     "XGRO"
   ],
   "email": {
-    "at": "2027-01-01T15:13:56.401183-05:00",
+    "at": "2027-01-01T15:33:32.214074-05:00",
     "tickers": [],
     "status": "nothing new in zone",
     "channel": null,
