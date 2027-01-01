@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T15:03:57.031143-05:00",
+  "checked_at": "2027-01-01T15:13:56.401183-05:00",
   "session_open": true,
   "quotes": {
     "RY.TO": {
@@ -7,7 +7,7 @@
       "as_of": "2026-12-31 15:45:00-05:00"
     },
     "TD.TO": {
-      "price": 156.7,
+      "price": 156.73,
       "as_of": "2026-12-31 15:45:00-05:00"
     },
     "BNS.TO": {
@@ -252,13 +252,13 @@
       "ticker": "TD",
       "symbol": "TD.TO",
       "kind": "Stock",
-      "price": 156.7,
+      "price": 156.73,
       "zone_low": 156.48,
       "zone_high": 158.26,
       "stop": 150.52,
       "target_one": 168.0,
       "as_of": "2026-12-31 15:45:00-05:00",
-      "sentence": "TD at $156.70 is inside its $156.48-$158.26 buy zone (stop $150.52, first target $168.00)."
+      "sentence": "TD at $156.73 is inside its $156.48-$158.26 buy zone (stop $150.52, first target $168.00)."
     },
     {
       "ticker": "WCN",
@@ -355,7 +355,7 @@
     "XGRO"
   ],
   "email": {
-    "at": "2027-01-01T15:03:57.031143-05:00",
+    "at": "2027-01-01T15:13:56.401183-05:00",
     "tickers": [],
     "status": "nothing new in zone",
     "channel": null,
