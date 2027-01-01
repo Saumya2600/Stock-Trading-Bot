@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T14:14:09.650599-05:00",
+  "checked_at": "2027-01-01T14:53:29.136623-05:00",
   "session_open": true,
   "quotes": {
     "RY.TO": {
@@ -20,10 +20,6 @@
     },
     "NA.TO": {
       "price": 205.62,
-      "as_of": "2026-12-31 15:45:00-05:00"
-    },
-    "MFC.TO": {
-      "price": 58.27,
       "as_of": "2026-12-31 15:45:00-05:00"
     },
     "IFC.TO": {
@@ -213,18 +209,6 @@
       "sentence": "L at $70.63 is inside its $69.79-$70.74 buy zone (stop $67.81, first target $72.17)."
     },
     {
-      "ticker": "MFC",
-      "symbol": "MFC.TO",
-      "kind": "Stock",
-      "price": 58.27,
-      "zone_low": 58.07,
-      "zone_high": 58.8,
-      "stop": 55.78,
-      "target_one": 61.43,
-      "as_of": "2026-12-31 15:45:00-05:00",
-      "sentence": "MFC at $58.27 is inside its $58.07-$58.80 buy zone (stop $55.78, first target $61.43)."
-    },
-    {
       "ticker": "NA",
       "symbol": "NA.TO",
       "kind": "Stock",
@@ -346,7 +330,6 @@
     "BNS",
     "CNR",
     "L",
-    "MFC",
     "NA",
     "NTR",
     "TD",
@@ -355,7 +338,7 @@
     "XGRO"
   ],
   "email": {
-    "at": "2027-01-01T14:14:09.650599-05:00",
+    "at": "2027-01-01T14:53:29.136623-05:00",
     "tickers": [],
     "status": "nothing new in zone",
     "channel": null,
