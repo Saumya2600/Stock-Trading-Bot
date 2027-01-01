@@ -1,6 +1,6 @@
 {
-  "checked_at": "2027-01-01T15:47:14.604219-05:00",
-  "session_open": true,
+  "checked_at": "2027-01-01T16:03:52.011452-05:00",
+  "session_open": false,
   "quotes": {
     "RY.TO": {
       "price": 259.89,
@@ -341,23 +341,11 @@
     "TD": "2027-01-01",
     "BNS": "2027-01-01"
   },
-  "fresh": [],
-  "already_alerted": [
-    "BNS",
-    "CNR",
-    "L",
-    "MFC",
-    "NA",
-    "NTR",
-    "TD",
-    "WCN",
-    "XBAL",
-    "XGRO"
-  ],
+  "note": "Session closed. Nothing was fetched; last quotes and alerts kept.",
   "email": {
-    "at": "2027-01-01T15:47:14.604219-05:00",
+    "at": "2027-01-01T16:03:52.011452-05:00",
     "tickers": [],
-    "status": "nothing new in zone",
+    "status": "session closed",
     "channel": null,
     "error": null
   }
